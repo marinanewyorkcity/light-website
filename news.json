@@ -1,5 +1,46 @@
 [
   {
+    "id": "macys-thanksgiving-day-parade-2026-highlights",
+    "date": "2026-11-29",
+    "type": "original coverage",
+    "featured": false,
+    "headline": "The 100th Macy's Thanksgiving Day Parade Finally Marched, 100 Inflatables Strong",
+    "lede": "Two days after a coastal storm forced the first postponement in the parade's history, the 100th Macy's Thanksgiving Day Parade marched through Manhattan on Saturday morning, November 28, 2026, with a record 100 inflatables, brand-new balloons, long-lost favorites back in the sky, and Santa Claus closing the celebration at Herald Square.",
+    "cover": "assets/news-covers/macys-thanksgiving-day-parade-2026-highlights.jpg",
+    "blocks": [
+      {
+        "kind": "text",
+        "html": "The parade was scheduled for Thursday, November 26, but a coastal storm brought heavy rain and winds gusting to 50 mph, and <a href=\"https://www.macys.com/parade\" target=\"_blank\" rel=\"noopener noreferrer\">Macy's</a> postponed it for the first time since the parade began in 1924. The balloons were deflated on Wednesday night and re-inflated on Friday afternoon as crew preparation. Saturday was dry, with morning clouds and afternoon sun, a high near 55, and west winds near 13 mph, well inside the balloon limits."
+      },
+      {
+        "kind": "youtube",
+        "id": "hHKuhcqJmnk",
+        "title": "Macy's Thanksgiving Day Parade NYC 2026 | Best Moments and Parade Highlights",
+        "watch": "https://www.youtube.com/watch?v=hHKuhcqJmnk"
+      },
+      {
+        "kind": "text",
+        "html": "For the centennial, Macy's sent up a record 100 inflatable elements, including eight new giant balloons. Sorcerer's Apprentice Mickey led the debuts, joined by Bluey wearing a Christmas cracker crown, Hello Kitty celebrating the Big Apple, Buckaroo Bob the Minion, Earl the Squirrel, and Billie Brightpaw, a cheerful new bear created by Macy's Studios. Snoopy appeared as Joe Cool for the first time, 42 feet long in sunglasses and a red sweater, with Woodstock tucked under his arm. A new balloonicle joined too: Fuzzyeti's Fur Wheel Drive from Levi's."
+      },
+      {
+        "kind": "text",
+        "html": "The 100th parade also brought back three pieces of parade history. Underdog returned for the first time since 1984, the canine superhero flew every year from 1965 to 1984. The Blue Hippopotamus came back as a recreation of the balloon that flew away in 1931 and was never found, despite a reward for its return. And Felix the Cat flew again, the parade's very first character balloon, from 1927."
+      },
+      {
+        "kind": "text",
+        "html": "Seven new floats rolled down Central Park West, including Macy's Parade All-Stars, a tribute carrying Bugs Bunny, Popeye, Sonic the Hedgehog, Scooby-Doo, the Teenage Mutant Ninja Turtles, Curious George and Bullwinkle. Tony Sarg's Amazing Marionettes honored the puppeteer who created the parade's first balloons, and the Hogwarts Holiday float brought a giant Sorting Hat with an animatronic mouth that announced each of the houses."
+      },
+      {
+        "kind": "text",
+        "html": "The 100th number itself has a story. The first parade marched on November 27, 1924, as Macy's Christmas Parade, with live animals from the Central Park Zoo, a six-mile route from 145th Street in Harlem, and 250,000 people watching. The parade was suspended from 1942 to 1944, when rubber and helium were needed for the war effort and Macy's donated 650 pounds of scrap rubber, which is why 2026 is the 100th parade, not the 103rd. In the early years, balloons were simply released into the sky at the end of the parade, a practice that ended in 1933. Snoopy holds the record for the most appearances of any character, 45 times since 1968. More than 11,000 volunteers and participants marched on Saturday, with about 100 handlers guiding each large balloon, and Tom Turkey, the parade's longest-running float, led the procession as always."
+      },
+      {
+        "kind": "text",
+        "html": "A historic parade. A century of memories. A celebration that was worth the wait."
+      }
+    ]
+  },
+  {
     "id": "coca-cola-holiday-caravan-times-square-2026",
     "date": "2026-11-29",
     "type": "original coverage",
