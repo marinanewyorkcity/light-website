@@ -1,5 +1,39 @@
 [
   {
+    "id": "coca-cola-holiday-caravan-times-square-2026",
+    "date": "2026-11-29",
+    "type": "original coverage",
+    "featured": false,
+    "headline": "The Coca-Cola Holiday Truck Rolled Into Times Square",
+    "lede": "The Coca-Cola Holiday Caravan brought its famous red truck to Times Square on Tuesday, turning the plaza into a free holiday village with Santa, a Christmas tree made of Coca-Cola bottles, and free Cokes for everyone.",
+    "blocks": [
+      {
+        "kind": "text",
+        "html": "On Tuesday, November 24, 2026, the <a href=\"https://www.coca-cola.com\" target=\"_blank\" rel=\"noopener noreferrer\">Coca-Cola</a> Holiday Caravan rolled into <a href=\"https://www.timessquarenyc.org\" target=\"_blank\" rel=\"noopener noreferrer\">Times Square</a> Plaza, at Seventh Avenue and West 47th Street, for a one-day stop from 2 to 8pm. The free holiday village filled the plaza with the truck, Santa, and Christmas lights under the billboards."
+      },
+      {
+        "kind": "instagram",
+        "url": "https://www.instagram.com/reel/DgJDsQUMA8k/",
+        "label": "The Coca-Cola Holiday Truck in Times Square",
+        "thumb": "assets/reel-thumbs/DgJDsQUMA8k.jpg",
+        "card_text": "One of the most iconic symbols of Christmas made a special appearance in the heart of New York City, bringing a little extra holiday magic to Times Square!",
+        "card_type": "reel"
+      },
+      {
+        "kind": "text",
+        "html": "The big red truck, wrapped in lights with Santa artwork, parked behind the barricades as the centerpiece. Santa sat on a red throne for free photos, next to a Christmas tree built from stacked glass Coca-Cola bottles and topped with a star. A vintage yellow New York taxi loaded with gift boxes stood ready for photos, giant illuminated Coca-Cola bottle sculptures rose nearby, and staff handed out free cans from ice buckets. There was a Costa Coffee hut with a giant Costa cup, a Coca-Cola Ornament Factory booth, postcards with vintage Coca-Cola Santas, ornaments personalized with your photo, and free gift wrap supplies. A banner over it all read: “From the North Pole to the Big Apple.”"
+      },
+      {
+        "kind": "text",
+        "html": "The caravan is in its 30th year in 2026, with six trucks making more than 270 stops in 28 US cities through December 20. The red truck is the star of Coca-Cola’s “Holidays Are Coming” campaign, and the Santa that Coca-Cola made famous in its advertising. This year’s theme is “Refresh Your Holidays.”"
+      },
+      {
+        "kind": "text",
+        "html": "The caravan continues in the New York area on November 25, 27 and 29. Marina met Santa in Times Square and filmed the truck for her reel."
+      }
+    ]
+  },
+  {
     "id": "macys-thanksgiving-day-parade-2026-storm-forecast",
     "date": "2026-11-26",
     "type": "original coverage",
