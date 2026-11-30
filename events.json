@@ -4011,5 +4011,296 @@
    "Parade",
    "Cultural"
   ]
+ },
+ {
+  "title": "Lights on the Cobbles: The Gansevoort Forest",
+  "months": [
+   "2026-11",
+   "2026-12",
+   "2027-01"
+  ],
+  "dateText": "Nov 25, 2026 - Jan 18, 2027",
+  "start": "2026-11-25",
+  "end": "2027-01-18",
+  "time": "Daily",
+  "location": "Gansevoort Plaza, Meatpacking District, Manhattan",
+  "price": "Free",
+  "why": "The Meatpacking District turns Gansevoort Plaza into an immersive winter forest of about 300 illuminated jewel-toned trees and shrubs spilling across the cobblestones, one of the most photogenic free holiday installs this season.",
+  "goodFor": "Everyone, photographers, evening walks",
+  "url": "https://meatpacking-district.com/the-2026-meatpacking-holiday-guide",
+  "picks": true,
+  "tags": [
+   "Christmas",
+   "Holiday lights",
+   "Public art"
+  ]
+ },
+ {
+  "title": "Stanley 1913 Museum of Questionable Gifts Pop-Up",
+  "months": [
+   "2026-11",
+   "2026-12"
+  ],
+  "dateText": "Nov 27 - Dec 6, 2026",
+  "start": "2026-11-27",
+  "end": "2026-12-06",
+  "time": "11 AM - 9 PM (Nov 27 from 2 PM; Dec 6 until 3 PM)",
+  "location": "188 Lafayette Street, SoHo, Manhattan",
+  "price": "Free entry",
+  "why": "Stanley 1913 turns a SoHo storefront into a tongue-in-cheek Museum of Questionable Gifts, a gallery of the season's worst presents, with a custom charm bar, live hand engraving and calligraphy, and a holiday gift shop.",
+  "goodFor": "Shoppers, holiday fans, pop-up hunters",
+  "url": "https://hypebeast.com/2026/11/stanley-1913-brings-its-museum-of-questionable-gifts-pop-up-to-new-york",
+  "picks": true,
+  "tags": [
+   "Pop-up",
+   "Holiday",
+   "SoHo"
+  ]
+ },
+ {
+  "title": "De'Longhi Italian Espresso Window",
+  "months": [
+   "2026-11",
+   "2026-12"
+  ],
+  "dateText": "Nov 19 - Dec 2, 2026",
+  "start": "2026-11-19",
+  "end": "2026-12-02",
+  "time": "7:30 AM - 5:30 PM daily (closed Thanksgiving)",
+  "location": "873 Washington Street, Meatpacking District, Manhattan",
+  "price": "Free espresso",
+  "why": "De'Longhi brings a little taste of Italy to the Meatpacking District with a wine window inspired espresso window serving complimentary espresso brewed on a Rivelia machine, a charming stop before a High Line walk.",
+  "goodFor": "Coffee lovers, walkers, Meatpacking visitors",
+  "url": "https://nycplugged.com/calendar/delonghi-out-of-home-pop-up/",
+  "picks": false,
+  "tags": [
+   "Pop-up",
+   "Food and drink"
+  ]
+ },
+ {
+  "title": "ARTECHOUSE: Spectacular Factory, The Holiday Multiverse",
+  "months": [
+   "2026-12",
+   "2027-01"
+  ],
+  "dateText": "Dec 4, 2026 - Jan 4, 2027",
+  "start": "2026-12-04",
+  "end": "2027-01-04",
+  "time": "Check ARTECHOUSE hours",
+  "location": "ARTECHOUSE, 439 West 15th Street, Chelsea Market, Manhattan",
+  "price": "Ticketed",
+  "why": "ARTECHOUSE turns its Chelsea Market space into a multisensory holiday gift factory where bells, candy canes, nutcrackers and trains come alive in light and sound, with interactive installations and a tile-flipping puzzle game.",
+  "goodFor": "Art lovers, immersive installations",
+  "url": "https://meatpacking-district.com/the-2026-meatpacking-holiday-guide",
+  "picks": true,
+  "tags": [
+   "Immersive",
+   "Holiday",
+   "Art"
+  ]
+ },
+ {
+  "title": "Apothékary x NEOM Holiday Pop-Up",
+  "months": [
+   "2026-12"
+  ],
+  "dateText": "Dec 3 - 4, 2026",
+  "start": "2026-12-03",
+  "end": "2026-12-04",
+  "time": "Check event hours",
+  "location": "Asano, 289 Bleecker Street, West Village, Manhattan",
+  "price": "Free entry",
+  "why": "Apothékary and NEOM slow the holidays down with warm drinks, cozy rituals, best-seller samples, personalized charms and jewels, limited-time offers and giveaways in a West Village shop.",
+  "goodFor": "Shoppers, wellness fans, West Village visitors",
+  "url": "https://nycplugged.com/calendar/category/pop-up/",
+  "picks": false,
+  "tags": [
+   "Pop-up",
+   "Wellness"
+  ]
+ },
+ {
+  "title": "Laura Geller Tuscan Sun Pop-Up",
+  "months": [
+   "2026-12"
+  ],
+  "dateText": "Dec 4 - 6, 2026",
+  "start": "2026-12-04",
+  "end": "2026-12-06",
+  "time": "Check event hours",
+  "location": "347 Broome Street, Nolita, Manhattan",
+  "price": "Free entry",
+  "why": "Laura Geller Beauty celebrates the launch of its Tuscan Sun fragrance with a little slice of Italy in Nolita, lush greenery, lemon trees and the charm of a Tuscan villa on a Broome Street storefront.",
+  "goodFor": "Beauty fans, shoppers, Nolita visitors",
+  "url": "https://nycplugged.com/calendar/category/pop-up/",
+  "picks": false,
+  "tags": [
+   "Pop-up",
+   "Beauty"
+  ]
+ },
+ {
+  "title": "Blueland Holiday Pop-Up at Librae Bakery",
+  "months": [
+   "2026-12"
+  ],
+  "dateText": "Dec 4 - 6, 2026",
+  "start": "2026-12-04",
+  "end": "2026-12-06",
+  "time": "Check event hours",
+  "location": "Librae Bakery, 35 Cooper Square, East Village, Manhattan",
+  "price": "Free entry",
+  "why": "Blueland celebrates the holidays with its NYC community at Librae Bakery, which created a limited-edition brown butter and white chocolate cinnamon danish inspired by the season, plus holiday shopping and surprises.",
+  "goodFor": "Food lovers, shoppers, East Village visitors",
+  "url": "https://nycplugged.com/calendar/category/pop-up/",
+  "picks": false,
+  "tags": [
+   "Pop-up",
+   "Food and drink"
+  ]
+ },
+ {
+  "title": "Panera Bread Holiday Pop-Up",
+  "months": [
+   "2026-12"
+  ],
+  "dateText": "Dec 4 - 6, 2026",
+  "start": "2026-12-04",
+  "end": "2026-12-06",
+  "time": "Check event hours",
+  "location": "Hudson Yards Public Square and Gardens, Manhattan",
+  "price": "Free entry, complimentary holiday lattes",
+  "why": "Panera Bread pops up at Hudson Yards for the holidays with complimentary holiday lattes, exclusive merch, festive photo backdrops and a baguette to take home.",
+  "goodFor": "Families, shoppers, Hudson Yards visitors",
+  "url": "https://nycplugged.com/calendar/category/pop-up/",
+  "picks": false,
+  "tags": [
+   "Pop-up",
+   "Holiday"
+  ]
+ },
+ {
+  "title": "Waste Me Not: A Momentary Mall by KraveBeauty",
+  "months": [
+   "2026-12"
+  ],
+  "dateText": "Dec 5 - 6, 2026",
+  "start": "2026-12-05",
+  "end": "2026-12-06",
+  "time": "Check event hours",
+  "location": "22 Wooster Street, SoHo, Manhattan",
+  "price": "Free entry",
+  "why": "KraveBeauty presents Waste Me Not, the only sustainable mall to shop this holiday season, with amika, Vestiaire Collective, iota and AORA: upcycled finds, plastic-free packaging, preloved treasures and exclusive deals in a SoHo storefront.",
+  "goodFor": "Shoppers, sustainability fans, SoHo visitors",
+  "url": "https://nycplugged.com/calendar/category/pop-up/",
+  "picks": false,
+  "tags": [
+   "Pop-up",
+   "Shopping",
+   "SoHo"
+  ]
+ },
+ {
+  "title": "LolaVie Lodge",
+  "months": [
+   "2026-12"
+  ],
+  "dateText": "Dec 5 - 6, 2026",
+  "start": "2026-12-05",
+  "end": "2026-12-06",
+  "time": "Check event hours",
+  "location": "Shopify New York, 131 Greene Street, SoHo, Manhattan",
+  "price": "Free entry",
+  "why": "Jennifer Aniston's haircare brand LolaVie opens a cozy lodge in SoHo with a Holiday Hair Bar, hot cocoa, a festive photo studio and new holiday hair favorites to shop.",
+  "goodFor": "Beauty fans, shoppers, SoHo visitors",
+  "url": "https://nycplugged.com/calendar/category/pop-up/",
+  "picks": false,
+  "tags": [
+   "Pop-up",
+   "Beauty",
+   "SoHo"
+  ]
+ },
+ {
+  "title": "BoxLunch Holiday Market",
+  "months": [
+   "2026-12"
+  ],
+  "dateText": "Dec 5, 2026",
+  "start": "2026-12-05",
+  "end": "2026-12-05",
+  "time": "Check event hours",
+  "location": "Ideal Glass Studios, 9 West 8th Street, West Village, Manhattan",
+  "price": "Free entry",
+  "why": "BoxLunch turns a West Village studio into a European-inspired holiday market for one day, with curated shopping chalets, interactive photo moments, free food and drink, and a philanthropic twist.",
+  "goodFor": "Shoppers, fandom fans, West Village visitors",
+  "url": "https://nycplugged.com/calendar/category/pop-up/",
+  "picks": false,
+  "tags": [
+   "Pop-up",
+   "Holiday market"
+  ]
+ },
+ {
+  "title": "Corona Holiday Hideaway",
+  "months": [
+   "2026-12"
+  ],
+  "dateText": "Dec 5, 2026",
+  "start": "2026-12-05",
+  "end": "2026-12-05",
+  "time": "Check event hours",
+  "location": "Hudson Yards Public Square and Gardens, Manhattan",
+  "price": "Free entry",
+  "why": "Corona brings the calm of its famous O'Tannenpalm holiday commercial to life for one day at Hudson Yards, a quiet hideaway in the middle of the holiday rush.",
+  "goodFor": "Holiday fans, Hudson Yards visitors",
+  "url": "https://nycplugged.com/calendar/category/pop-up/",
+  "picks": false,
+  "tags": [
+   "Pop-up",
+   "Holiday"
+  ]
+ },
+ {
+  "title": "Seaport Chanukah Celebration",
+  "months": [
+   "2026-12"
+  ],
+  "dateText": "Dec 6, 2026",
+  "start": "2026-12-06",
+  "end": "2026-12-06",
+  "time": "3:00 - 5:00 PM",
+  "location": "Heineken Riverdeck, Pier 17, Seaport, Manhattan",
+  "price": "Free",
+  "why": "The Seaport lights its Chanukah menorah on the Pier 17 Riverdeck with an afternoon celebration on the waterfront, a warm counterpart to the neighborhood's tree lighting earlier in the week.",
+  "goodFor": "Families, holiday outings, waterfront visitors",
+  "url": "https://newyorkcitywave.com/news/seaport-holiday-tree-lighting-fulton-front-dec-1-2026/",
+  "picks": false,
+  "tags": [
+   "Hanukkah",
+   "Holiday"
+  ]
+ },
+ {
+  "title": "Hanukkah Family Day at The Jewish Museum",
+  "months": [
+   "2026-12"
+  ],
+  "dateText": "Dec 6, 2026",
+  "start": "2026-12-06",
+  "end": "2026-12-06",
+  "time": "11:00 AM - 3:30 PM (Joanie Leeds concerts at 11:30 AM and 1:30 PM)",
+  "location": "The Jewish Museum, 1109 Fifth Avenue at 92nd Street, Upper East Side, Manhattan",
+  "price": "$24 adults; free for visitors 18 and under and members",
+  "why": "The Jewish Museum's Hanukkah Family Day fills the Upper East Side museum with art-making, a display of more than 130 menorahs, a PJ Library book nook and two Joanie Leeds concerts.",
+  "goodFor": "Families, kids, museum visitors, holiday outings",
+  "url": "https://thejewishmuseum.org/",
+  "picks": false,
+  "tags": [
+   "Hanukkah",
+   "Family",
+   "Museum"
+  ]
  }
 ]
