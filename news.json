@@ -1,11 +1,51 @@
 [
   {
+    "id": "tavern-on-the-green-tree-lighting-2026",
+    "date": "2026-12-01",
+    "type": "original coverage",
+    "featured": false,
+    "headline": "Tavern on the Green Lights Its Christmas Tree With POP MART Twinkle Twinkle",
+    "lede": "Tavern on the Green lit its Christmas tree on December 1 for its 10th annual celebration, partnering with POP MART for the first U.S. appearance of Twinkle Twinkle.",
+    "cover": "assets/news-covers/tavern-on-the-green-tree-lighting-2026.jpg",
+    "blocks": [
+      {
+        "kind": "text",
+        "html": "<a href=\"https://www.tavernonthegreen.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Tavern on the Green</a> held its 10th Annual Christmas Tree Lighting on Tuesday, December 1, from 5:30 p.m. to 8:30 p.m. at West 67th Street and Central Park West. The free celebration partnered with <a href=\"https://www.popmart.com/us\" target=\"_blank\" rel=\"noopener noreferrer\">POP MART</a>, bringing Twinkle Twinkle to the United States for the first time."
+      },
+      {
+        "kind": "image",
+        "src": "assets/news-photos/tavern-on-the-green-tree-2026.jpg",
+        "caption": "The Tavern on the Green Christmas tree lit under strings of lights, with nutcracker figures beside it.",
+        "alt": "Tavern on the Green Christmas tree lit at night under strings of lights with nutcracker figures"
+      },
+      {
+        "kind": "text",
+        "html": "The evening included live entertainment from DJ Tweed and the Manhattan Carolers, a special Twinkle Twinkle performance at 6:30 p.m., and the official tree lighting at 7:00 p.m. Guests were treated to complimentary hot chocolate, hot apple cider, cookies, and passed hors d'oeuvres, with an exclusive Tavern on the Green x Twinkle Twinkle holiday menu available for purchase."
+      },
+      {
+        "kind": "image",
+        "src": "assets/news-photos/tavern-on-the-green-twinkle-twinkle-2026.jpg",
+        "caption": "POP MART Twinkle Twinkle at Tavern on the Green.",
+        "alt": "POP MART Twinkle Twinkle character at Tavern on the Green"
+      },
+      {
+        "kind": "text",
+        "html": "Marina photographed the tree after it lit, glowing under a canopy of string lights with nutcracker figures standing guard beside it."
+      },
+      {
+        "kind": "text",
+        "html": "Tucked at the edge of Central Park, Tavern on the Green feels made for December: a historic restaurant, a tree lit against the dark park, and warm light spilling across the courtyard."
+      }
+    ]
+  },
+  {
     "id": "lotte-new-york-palace-tree-lighting-2026",
     "date": "2026-12-01",
     "type": "original coverage",
     "featured": false,
     "headline": "Lotte New York Palace Lights Its Courtyard Christmas Tree With MJ The Musical",
     "lede": "Christmas met Broadway at Lotte New York Palace on December 1, as the hotel lit its 30-foot courtyard tree with a special performance by the cast of MJ The Musical.",
+    "cover": "assets/news-covers/lotte-new-york-palace-tree-lighting-2026.jpg",
     "blocks": [
       {
         "kind": "text",
