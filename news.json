@@ -1,5 +1,77 @@
 [
   {
+    "id": "lotte-new-york-palace-tree-lighting-2026",
+    "date": "2026-12-01",
+    "type": "original coverage",
+    "featured": false,
+    "headline": "Lotte New York Palace Lights Its Courtyard Christmas Tree With MJ The Musical",
+    "lede": "Christmas met Broadway at Lotte New York Palace on December 1, as the hotel lit its 30-foot courtyard tree with a special performance by the cast of MJ The Musical.",
+    "blocks": [
+      {
+        "kind": "text",
+        "html": "<a href=\"https://www.lottehotel.com/new-york-palace/en.html\" target=\"_blank\" rel=\"noopener noreferrer\">Lotte New York Palace</a> held its annual Tree Lighting on Tuesday, December 1, in the courtyard at 455 Madison Avenue, across from St. Patrick's Cathedral. The celebration ran from 5:00 p.m. to 7:00 p.m. by RSVP, with champagne, passed bites, and a surprise performance."
+      },
+      {
+        "kind": "instagram",
+        "url": "https://www.instagram.com/reel/DgbsT_1AsD4/",
+        "label": "Lotte New York Palace Christmas tree lighting",
+        "thumb": "assets/reel-thumbs/DgbsT_1AsD4.jpg",
+        "card_text": "Christmas magic meets Broadway at Lotte New York Palace!",
+        "card_type": "reel"
+      },
+      {
+        "kind": "text",
+        "html": "The surprise was Broadway. Cast members from <a href=\"https://mjthemusical.com/\" target=\"_blank\" rel=\"noopener noreferrer\">MJ The Musical</a> performed for the crowd, bringing Michael Jackson's music into the courtyard before the tree lit up. Marina filmed the celebration that evening."
+      },
+      {
+        "kind": "text",
+        "html": "The courtyard tree stands 30 feet tall, dressed with 4,500 lights and more than 1,000 ornaments. It sits in front of the historic Villard Mansion, one of Midtown's most elegant Christmas settings, with the hotel's holiday decor glowing around it."
+      },
+      {
+        "kind": "text",
+        "html": "The Palace starts its season early, with holiday decor returning to the grand lobby and courtyard in late November. After the lighting, the courtyard tree becomes a quieter, more glamorous stop than the big public lightings, a Christmas postcard tucked between Madison Avenue and Fifth Avenue."
+      }
+    ]
+  },
+  {
+    "id": "bryant-park-christmas-tree-lighting-2026",
+    "date": "2026-12-01",
+    "type": "original coverage",
+    "featured": false,
+    "headline": "Bryant Park Lights Its 45-Foot Christmas Tree for the 2026 Holiday Season",
+    "lede": "Bryant Park lit its 45-foot Christmas tree on December 1, opening the holiday season at Bank of America Winter Village with Olympic skaters, choirs, and fireworks over Midtown.",
+    "blocks": [
+      {
+        "kind": "text",
+        "html": "The annual <a href=\"https://bryantpark.org/calendar/event/tree-lighting/2026-12-01\" target=\"_blank\" rel=\"noopener noreferrer\">Bryant Park</a> Tree Lighting returned to <a href=\"https://wintervillage.org\" target=\"_blank\" rel=\"noopener noreferrer\">Bank of America Winter Village</a> on Tuesday, December 1, from 5:30 p.m. to 6:30 p.m. The free show was hosted by three-time Tony Award-nominated actress and singer Jennifer Simard."
+      },
+      {
+        "kind": "instagram",
+        "url": "https://www.instagram.com/reel/DgbKqaCR6Tv/",
+        "label": "Bryant Park Christmas tree lighting",
+        "thumb": "assets/reel-thumbs/DgbKqaCR6Tv.jpg",
+        "card_text": "The Christmas tree at Bryant Park is officially lit for the 2026 holiday season.",
+        "card_type": "reel"
+      },
+      {
+        "kind": "text",
+        "html": "The ice filled with top figure skating talent, including 2026 Olympic gold medalist Danny O'Shea with partner Gretchen Donlan, 2026 Olympian Andrew Torgashev, U.S. Olympian Ashley Cain, Junior Grand Prix Champion Jacob Sanchez, and professional skating duo Lara and Neill Shelton. They were joined by The Skyliners, Figure Skating in Harlem, and Ice Theatre of New York, with holiday music from the Sing Harlem Choir and the LaGuardia High School Show Choir."
+      },
+      {
+        "kind": "text",
+        "html": "This year's tree stands 45 feet tall and weighs more than 8,000 pounds. It carries over 12,000 lights and 1,200 oversized ornaments, including giant glimmering pine cones and traditional holiday bells. The evening concluded with fireworks and the lighting of the tree."
+      },
+      {
+        "kind": "text",
+        "html": "Entry began at 3:30 p.m. on a first come, first served basis, and the show was also livestreamed for anyone who could not get into the park. Public skating resumed right after the show, around 6:20 p.m."
+      },
+      {
+        "kind": "text",
+        "html": "With the tree lit, Bryant Park becomes one of Midtown's prettiest December stops: skaters circling under the lights, the Winter Village shops glowing around the rink, and the skyline rising behind it all."
+      }
+    ]
+  },
+  {
     "id": "times-square-wishing-wall-2027",
     "date": "2026-12-01",
     "type": "original coverage",
