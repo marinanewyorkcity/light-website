@@ -1,5 +1,51 @@
 [
   {
+    "id": "times-square-wishing-wall-2027",
+    "date": "2026-12-01",
+    "type": "original coverage",
+    "featured": false,
+    "headline": "Times Square Wishing Wall Opens for New Year's Eve 2027",
+    "lede": "The Times Square New Year's Eve Wishing Wall is open for 2027, inviting visitors to write a wish on official confetti that will fall over Times Square at midnight on December 31.",
+    "blocks": [
+      {
+        "kind": "text",
+        "html": "The <a href=\"https://www.timessquarenyc.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Times Square Alliance</a> and <a href=\"https://onetimessquare.com/\" target=\"_blank\" rel=\"noopener noreferrer\">One Times Square</a> opened the 2027 Wishing Wall on December 1. The annual tradition gives people in New York and around the world a way to send a hope for the coming year into the sky with the New Year's Eve confetti."
+      },
+      {
+        "kind": "text",
+        "html": "In person, the Wishing Wall is on the Broadway plazas between 45th and 47th Streets. It is open daily from 11:00 a.m. to 8:00 p.m. through December 29, and closed on Christmas Day, December 25. Marina filmed the Wishing Wall in Times Square on opening day."
+      },
+      {
+        "kind": "instagram",
+        "url": "https://www.instagram.com/reel/DganEq5MhCB/",
+        "label": "The 2027 Wishing Wall in Times Square",
+        "thumb": "assets/reel-thumbs/DganEq5MhCB.jpg",
+        "card_text": "Make a wish, New York! Times Square officially opened its 2027 New Year's Eve Wishing Wall.",
+        "card_type": "reel"
+      },
+      {
+        "kind": "text",
+        "html": "Visitors can write a wish on a piece of confetti at the wall. Wishes can also be submitted online through the <a href=\"https://www.tsq.org/Wish\" target=\"_blank\" rel=\"noopener noreferrer\">Virtual Wishing Wall</a>. This year, guests at the ticketed One Times Square Skywalk Viewing Deck can also submit a wish on site."
+      },
+      {
+        "kind": "text",
+        "html": "Each wish collected by December 29 will be printed on confetti and become part of the 3,000 pounds released over Times Square at midnight on New Year's Eve. Wishes submitted online after December 28 will be saved for the following year's celebration."
+      },
+      {
+        "kind": "text",
+        "html": "\"The New Year's Eve Wishing Wall is one of Times Square's most beloved traditions, bringing together the hopes and dreams of people from around the world as we prepare to welcome a new year,\" said Tom Harris, President of the Times Square Alliance."
+      },
+      {
+        "kind": "text",
+        "html": "Jonathan Bennett, host of Times Square New Year's Eve, called the wall a special tradition because it lets people take part whether they are in Times Square or watching from halfway around the world. Fred Dixon, President and CEO of <a href=\"https://www.nyctourism.com/\" target=\"_blank\" rel=\"noopener noreferrer\">NYC Tourism + Conventions</a>, said it turns the celebration into a shared experience for visitors from every corner of the globe."
+      },
+      {
+        "kind": "text",
+        "html": "For anyone passing through Times Square in December, it is a small stop with a big New York ending: one written wish, carried into the confetti storm at midnight."
+      }
+    ]
+  },
+  {
     "id": "macys-thanksgiving-day-parade-2026-highlights",
     "date": "2026-11-29",
     "type": "original coverage",
