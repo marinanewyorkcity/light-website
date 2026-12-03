@@ -1,5 +1,48 @@
 [
   {
+    "id": "rockefeller-center-tree-lighting-2026",
+    "date": "2026-12-02",
+    "type": "original coverage",
+    "featured": false,
+    "headline": "Rockefeller Center Christmas Tree Lit for the 2026 Holiday Season",
+    "lede": "The Rockefeller Center Christmas Tree was lit at 9:58 p.m. on December 2, as thousands gathered in Midtown for the start of the holiday season in New York.",
+    "cover": "assets/news-covers/rockefeller-center-tree-lighting-2026.jpg",
+    "blocks": [
+      {
+        "kind": "text",
+        "html": "The world-famous <a href=\"https://www.rockefellercenter.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Rockefeller Center</a> Christmas Tree lit up on Wednesday, December 2, at 9:58 p.m. Tishman Speyer Chairman Jerry Speyer and CEO Rob Speyer flipped the switch with New York City Mayor Zohran Mamdani and Christmas in Rockefeller Center host Cynthia Erivo."
+      },
+      {
+        "kind": "instagram",
+        "url": "https://www.instagram.com/reel/DgeJHMtOaSM/",
+        "label": "Rockefeller Center Christmas tree lighting",
+        "thumb": "assets/reel-thumbs/DgeJHMtOaSM.jpg",
+        "card_text": "IT'S OFFICIAL! THE TREE IS LIT! The Rockefeller Center Christmas Tree is finally shining over New York City!",
+        "card_type": "reel"
+      },
+      {
+        "kind": "text",
+        "html": "This year's tree is a 76-foot Norway Spruce from West Edmeston, New York, donated by the Decker family. It weighs 11 tons, stands 50 feet wide, and carries 55,550 multi-colored, energy-efficient LED lights strung on more than five miles of wire. The crystal star on top, designed by architect Daniel Libeskind, has 70 spikes covered in 3 million crystals, measures nearly 9.5 feet across, and weighs 900 pounds."
+      },
+      {
+        "kind": "text",
+        "html": "Mario Lopez, WNBC anchor David Ushery, and Saturday TODAY co-anchor Laura Jarrett hosted the regional hour from 7:00 p.m. to 8:00 p.m. Cynthia Erivo hosted the national special from 8:00 p.m. to 10:00 p.m., with appearances by TODAY anchors Carson Daly, Savannah Guthrie, Craig Melvin, and Al Roker. Performers included Kelly Clarkson, EJAE, Kirk Franklin, Wynonna Judd, JYT, Jamie Miller, Alanis Morissette, Brad Paisley, and Alex Warren, with the Radio City Rockettes performing in line with tradition."
+      },
+      {
+        "kind": "text",
+        "html": "The tree was cut on November 5 and arrived in New York City on November 7. The Decker family attended the lighting ceremony. Marina filmed the lit tree and the crowd that evening."
+      },
+      {
+        "kind": "text",
+        "html": "Spectators can view the tree daily from 5:00 a.m. to midnight, all day on Christmas, and from 5:00 a.m. to 9:00 p.m. on New Year's Eve. The tradition began with a tree put up by construction workers in 1931, and the first official lighting ceremony followed in 1933."
+      },
+      {
+        "kind": "text",
+        "html": "For a view from above, <a href=\"https://glnk.io/x9qvw/feverxmarinanewyorkcity9hw\" target=\"_blank\" rel=\"noopener noreferrer\">Top of the Rock</a> tickets are available through Fever, with code MARINANYC10 for a discount on experiences without an existing discount."
+      }
+    ]
+  },
+  {
     "id": "tavern-on-the-green-tree-lighting-2026",
     "date": "2026-12-01",
     "type": "original coverage",
