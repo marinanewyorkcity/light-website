@@ -1,5 +1,44 @@
 [
   {
+    "id": "nyse-christmas-tree-lit-2026",
+    "date": "2026-12-03",
+    "type": "original coverage",
+    "featured": false,
+    "headline": "NYSE Lights Its Christmas Tree for the 103rd Annual Celebration",
+    "lede": "Wall Street got dressed up for Christmas on December 3, as the New York Stock Exchange lit its tree for the 103rd annual celebration in the Financial District.",
+    "cover": "assets/news-covers/nyse-christmas-tree-lit-2026.jpg",
+    "blocks": [
+      {
+        "kind": "text",
+        "html": "The <a href=\"https://www.nyse.com/event/annual-tree-lighting\" target=\"_blank\" rel=\"noopener noreferrer\">New York Stock Exchange</a> held its 103rd Annual Tree Lighting on Thursday, December 3, from 3:30 p.m. to 6:30 p.m. at Wall and Broad Streets. The free celebration brought live music, a holiday market, and company booths to the street outside the Exchange."
+      },
+      {
+        "kind": "instagram",
+        "url": "https://www.instagram.com/reel/DggUm_1sv9I/",
+        "label": "NYSE Christmas tree lighting",
+        "thumb": "assets/reel-thumbs/DggUm_1sv9I.jpg",
+        "card_text": "Even Wall Street gets dressed up for Christmas! Tonight, the New York Stock Exchange Christmas Tree Lighting 2026 brought the holiday spirit to the heart of Manhattan's Financial District!",
+        "card_type": "reel"
+      },
+      {
+        "kind": "text",
+        "html": "The PS 150 Children's Choir opened the festivities. The lineup also included the NYC Gay Men's Chorus, Nicolas King, Griffin McIntyre, the cast of Little Shop of Horrors, The Hit Squad, Robin S., and Billy Porter."
+      },
+      {
+        "kind": "text",
+        "html": "This year's tree is a 75-foot Norway spruce from Stormville, in the Dutchess County town of Beekman. It was cut on November 10 and now stands in front of the NYSE building, covered in colorful lights with a snowflake topper. Marina filmed the lit tree and the crowd that evening."
+      },
+      {
+        "kind": "text",
+        "html": "The celebration also continued the NYSE Global Giving Campaign, with more than 300 listed companies taking part and receiving a commemorative custom ornament. Booths from participating companies and charitable organizations filled the holiday market."
+      },
+      {
+        "kind": "text",
+        "html": "The NYSE tree lighting tradition dates back to 1923, nearly a decade before Rockefeller Center's first tree. A day after the Rockefeller Center lighting, Wall Street has its own Christmas moment, with the tree glowing between the columns of the Exchange and the towers of the Financial District."
+      }
+    ]
+  },
+  {
     "id": "rockefeller-center-tree-lighting-2026",
     "date": "2026-12-02",
     "type": "original coverage",
