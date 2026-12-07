@@ -5119,5 +5119,290 @@
       "Indoor",
       "Ticketed"
     ]
+  },
+  {
+    "title": "Woolly Jolly Holiday at ARTE MUSEUM New York",
+    "months": [
+      "2026-11",
+      "2026-12",
+      "2027-01"
+    ],
+    "dateText": "Nov 30, 2026 - Jan 3, 2027",
+    "start": "2026-11-30",
+    "end": "2027-01-03",
+    "time": "Daily 10:00 AM - 9:00 PM; last entry 7:30 PM",
+    "location": "ARTE MUSEUM New York, 61 Chelsea Piers, Chelsea, Manhattan",
+    "price": "Ticketed",
+    "why": "ARTE MUSEUM gives three immersive galleries a holiday transformation with large-scale projections, festive color and a flock of red sheep, plus seasonal workshops and performances on select dates.",
+    "goodFor": "Families, immersive art fans, holiday outings, photo spots",
+    "url": "https://newyork.artemuseum.com/",
+    "picks": true,
+    "tags": [
+      "Christmas",
+      "Experience",
+      "Photo spot",
+      "Family friendly",
+      "Indoor",
+      "Museum",
+      "Ticketed"
+    ]
+  },
+  {
+    "title": "Times Square New Year's Eve Wishing Wall",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 1-29, 2026",
+    "start": "2026-12-01",
+    "end": "2026-12-29",
+    "time": "Daily 11:00 AM - 8:00 PM; closed Dec 25",
+    "location": "Broadway Plaza between 45th and 46th Streets, Times Square, Manhattan",
+    "price": "Free",
+    "why": "Write a wish for 2027 on official Times Square confetti and pin it to the Wishing Wall. The wishes are gathered and released over the crowd at midnight on New Year's Eve.",
+    "goodFor": "Visitors, families, New Year's Eve fans, photo spots",
+    "url": "https://www.timessquarenyc.org/events",
+    "picks": true,
+    "tags": [
+      "New Year's Eve",
+      "Public art",
+      "Photo spot",
+      "City event",
+      "Family friendly",
+      "Free",
+      "Outdoor"
+    ]
+  },
+  {
+    "title": "First Snow at Genesis House",
+    "months": [
+      "2026-12",
+      "2027-01",
+      "2027-02"
+    ],
+    "dateText": "Dec 3, 2026 - Feb 14, 2027",
+    "start": "2026-12-03",
+    "end": "2027-02-14",
+    "time": "Tuesday-Sunday 11:00 AM - 7:00 PM; closed Mondays",
+    "location": "Genesis House, 40A 10th Avenue, Meatpacking District, Manhattan",
+    "price": "Free",
+    "why": "Genesis House turns Korean first-snow traditions into a short immersive winter exhibition with sculptural installations, dynamic light, a snowfall moment and a winter garden.",
+    "goodFor": "Art lovers, date nights, Meatpacking visitors, photo spots",
+    "url": "https://www.genesishouse.com/us/en/nyc/first-snow-experience-nyc.html",
+    "picks": true,
+    "tags": [
+      "Exhibition",
+      "Experience",
+      "Cultural",
+      "Photo spot",
+      "Date night",
+      "Family friendly",
+      "Free",
+      "Indoor"
+    ]
+  },
+  {
+    "title": "Hester Street Fair Holiday Makers Mart",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 3-6, 10-13 & 17-20, 2026",
+    "start": "2026-12-03",
+    "end": "2026-12-20",
+    "time": "Thursday-Sunday 11:00 AM - 7:00 PM; happy hour Thursday and Friday 6:00-8:00 PM",
+    "location": "185 East Broadway, Lower East Side, Manhattan",
+    "price": "Free entry",
+    "why": "Hester Street Fair moves indoors for three long weekends, with a 12-day gift shop of New York makers, rotating weekend vendors, demos, workshops and evening happy hours.",
+    "goodFor": "Holiday shoppers, local makers, Lower East Side visitors",
+    "url": "https://hesterstreetfair.com/highlights/2026-holiday-makers-mart/",
+    "picks": false,
+    "tags": [
+      "Holiday market",
+      "Christmas",
+      "Shopping",
+      "Family friendly",
+      "Free",
+      "Indoor",
+      "Photo spot"
+    ]
+  },
+  {
+    "title": "Hokusai at Mercer Labs",
+    "months": [
+      "2026-12",
+      "2027-01",
+      "2027-02",
+      "2027-03"
+    ],
+    "dateText": "Dec 10, 2026 - Mar 31, 2027",
+    "start": "2026-12-10",
+    "end": "2027-03-31",
+    "time": "Sunday-Thursday 10:00 AM - 8:00 PM; Friday-Saturday 10:00 AM - 10:00 PM",
+    "location": "Mercer Labs Museum of Art and Technology, 21 Dey Street, Lower Manhattan",
+    "price": "Tickets from $42",
+    "why": "Mercer Labs devotes all 11 rooms to Katsushika Hokusai, with monumental projections, spatial sound and interactive installations that put visitors inside the Great Wave and his landscapes.",
+    "goodFor": "Art lovers, immersive installations, families, photo spots",
+    "url": "https://mercerlabs.com/press/hokusai/",
+    "picks": true,
+    "tags": [
+      "Exhibition",
+      "Experience",
+      "Art",
+      "Photo spot",
+      "Family friendly",
+      "Indoor",
+      "Museum",
+      "Ticketed"
+    ]
+  },
+  {
+    "title": "Not-A-Normal Holiday Show",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 11-13 & 18-20, 2026",
+    "start": "2026-12-11",
+    "end": "2026-12-20",
+    "time": "Fridays 4:00-9:00 PM; Saturdays and Sundays 10:00 AM - 6:00 PM",
+    "location": "Iron 23, 29 West 23rd Street, Flatiron District, Manhattan",
+    "price": "Tickets from $28",
+    "why": "Normal New York fills two floors of Iron 23 with more than 150 vintage dealers, independent designers, artists and makers, with a different lineup each weekend.",
+    "goodFor": "Vintage shoppers, fashion fans, holiday gift hunters",
+    "url": "https://www.eventbrite.com/e/not-a-normal-holiday-show-flatiron-nyc-dec-1113-dec-1820-tickets-2004493427802?aff=ebdssbdestsearch",
+    "picks": false,
+    "tags": [
+      "Holiday market",
+      "Christmas",
+      "Fashion",
+      "Shopping",
+      "Family friendly",
+      "Indoor",
+      "Photo spot",
+      "Ticketed"
+    ]
+  },
+  {
+    "title": "December the TwELFth at Rockefeller Center",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 12, 2026",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "time": "10:00 AM - 6:00 PM",
+    "location": "Radio Park, Rockefeller Center, Midtown Manhattan",
+    "price": "Free",
+    "why": "Warner Bros. turns Radio Park into a one-day Elf winter wonderland with all-day screenings, festive photo opportunities, treats, activities and giveaways beside the Rockefeller Center tree.",
+    "goodFor": "Families, Elf fans, Christmas outings, photo spots",
+    "url": "https://parade.com/travel/rockefeller-center-is-transforming-into-a-free-elf-inspired-winter-wonderland-for-one-day-only",
+    "picks": true,
+    "tags": [
+      "Christmas",
+      "Pop-up",
+      "Photo spot",
+      "Family friendly",
+      "Free",
+      "Outdoor"
+    ]
+  },
+  {
+    "title": "Emily in Paris: One Final Rendezvous",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 12-13, 2026",
+    "start": "2026-12-12",
+    "end": "2026-12-13",
+    "time": "11:00 AM - 7:00 PM",
+    "location": "214 Lafayette Street, SoHo, Manhattan",
+    "price": "Free; first come, first served",
+    "why": "Netflix takes over a five-story SoHo building for the final season of Emily in Paris, anchored by an exterior Eiffel Tower sculpture and filled with fashion, beauty, food and photo moments.",
+    "goodFor": "Emily in Paris fans, fashion lovers, SoHo visitors, photo spots",
+    "url": "https://www.nickalive.net/2026/12/bonjour-netflix-invites-fans-to.html",
+    "picks": true,
+    "tags": [
+      "Pop-up",
+      "Experience",
+      "Fashion",
+      "Photo spot",
+      "Family friendly",
+      "Free",
+      "Indoor"
+    ]
+  },
+  {
+    "title": "Prada Vision Playground",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 12-13, 2026",
+    "start": "2026-12-12",
+    "end": "2026-12-13",
+    "time": "11:00 AM - 7:00 PM; public access by registration",
+    "location": "13 Crosby Street, SoHo, Manhattan",
+    "price": "Free with registration",
+    "why": "Prada Eyewear turns a SoHo storefront into an immersive playground of light, color, visual challenges and eyewear try-on stations for its new optical collections.",
+    "goodFor": "Fashion lovers, design fans, SoHo visitors, photo spots",
+    "url": "https://www.thehypemagazine.com/2026/12/04/prada-eyewear-vision-playground-new-york/",
+    "picks": true,
+    "tags": [
+      "Pop-up",
+      "Experience",
+      "Fashion",
+      "Photo spot",
+      "Family friendly",
+      "Free",
+      "Indoor"
+    ]
+  },
+  {
+    "title": "Santa's Corner at Bryant Park",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 14-18, 2026",
+    "start": "2026-12-14",
+    "end": "2026-12-18",
+    "time": "10:00 AM - 12:00 PM",
+    "location": "Behind Le Carrousel, Bryant Park Winter Village, Midtown Manhattan",
+    "price": "Free; first come, first served",
+    "why": "Santa returns to Bryant Park for five weekday mornings of free photos behind Le Carrousel, with complimentary props and the Winter Village shops and rink steps away.",
+    "goodFor": "Families, kids, Christmas photos, Bryant Park visitors",
+    "url": "https://bryantpark.org/calendar/event/santas-corner",
+    "picks": true,
+    "tags": [
+      "Christmas",
+      "Photo spot",
+      "Family friendly",
+      "Free",
+      "Outdoor"
+    ]
+  },
+  {
+    "title": "Across Wine-Dark Seas: Art and Identity beyond Ancient Greece",
+    "months": [
+      "2026-12",
+      "2027-01",
+      "2027-02",
+      "2027-03",
+      "2027-04"
+    ],
+    "dateText": "Dec 20, 2026 - Apr 11, 2027",
+    "start": "2026-12-20",
+    "end": "2027-04-11",
+    "time": "Sunday-Thursday 10:00 AM - 5:00 PM; Friday-Saturday 10:00 AM - 9:00 PM; closed Wednesdays",
+    "location": "The Met Fifth Avenue, 1000 Fifth Avenue, Upper East Side, Manhattan",
+    "price": "Included with museum admission",
+    "why": "The Met brings together more than 180 ancient works to show how maritime trade and cultural exchange across the Mediterranean shaped Greek art and identity.",
+    "goodFor": "Art lovers, museum visitors, history fans",
+    "url": "https://www.metmuseum.org/exhibitions",
+    "picks": false,
+    "tags": [
+      "Exhibition",
+      "Cultural",
+      "Family friendly",
+      "Indoor",
+      "Museum",
+      "Ticketed"
+    ]
   }
 ]
