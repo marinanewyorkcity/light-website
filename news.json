@@ -1,5 +1,75 @@
 [
   {
+    "id": "chabad-midtown-ice-menorah-fifth-avenue-2026",
+    "date": "2026-12-07",
+    "type": "original coverage",
+    "featured": false,
+    "headline": "Giant Ice Menorah Turns Fifth Avenue Into a Hanukkah Block Party",
+    "lede": "A 12-foot menorah carved from ice turned the sidewalk at 509 Fifth Avenue into a Hanukkah dance floor on December 7.",
+    "cover": "assets/news-covers/chabad-midtown-ice-menorah-fifth-avenue-2026.jpg",
+    "blocks": [
+      {
+        "kind": "text",
+        "html": "<a href=\"https://www.chabadmidtown.com/templates/articlecco_cdo/aid/6701548/jewish/Fire-Ice-Giant-Ice-Menorah.htm\" target=\"_blank\" rel=\"noopener noreferrer\">Chabad of Midtown Manhattan</a> held its Fire &amp; Ice celebration on Monday, December 7, the fourth night of Hanukkah, outside 509 Fifth Avenue. The ice carving began at 5:30 p.m., followed by the menorah lighting at 6:00 p.m."
+      },
+      {
+        "kind": "instagram",
+        "url": "https://www.instagram.com/reel/Dgq4ORdOQRR/",
+        "label": "Chabad of Midtown ice menorah on Fifth Avenue",
+        "thumb": "assets/reel-thumbs/Dgq4ORdOQRR.jpg",
+        "card_text": "This is what a Hanukkah party on Fifth Avenue looks like.",
+        "card_type": "reel"
+      },
+      {
+        "kind": "text",
+        "html": "A 12-foot menorah was carved out of ice with a chainsaw, then lit with flames flickering above the crowd. The free celebration included doughnuts, latkes, and music."
+      },
+      {
+        "kind": "text",
+        "html": "Kosha Dillz was on the mic as the crowd sang and danced on the Midtown sidewalk. Marina filmed the party that night, with the ice menorah glowing over Fifth Avenue."
+      },
+      {
+        "kind": "text",
+        "html": "For one December night, one of Manhattan's busiest avenues felt like a neighborhood block party, built around fire, ice, and Hanukkah light."
+      }
+    ]
+  },
+  {
+    "id": "worlds-largest-menorah-grand-army-plaza-2026",
+    "date": "2026-12-05",
+    "type": "original coverage",
+    "featured": false,
+    "headline": "World's Largest Menorah Lights Up Grand Army Plaza for Hanukkah",
+    "lede": "The world's largest menorah lit up Grand Army Plaza on December 5, as New Yorkers and visitors gathered on Fifth Avenue for the second night of Hanukkah.",
+    "cover": "assets/news-covers/worlds-largest-menorah-grand-army-plaza-2026.jpg",
+    "blocks": [
+      {
+        "kind": "text",
+        "html": "The second Hanukkah candle was lit at <a href=\"https://www.centralpark.com/events/lighting-of-the-worlds-largest-menorah/\" target=\"_blank\" rel=\"noopener noreferrer\">Grand Army Plaza</a> on Saturday, December 5, at 8:30 p.m., after Shabbat ended. The menorah stands at Fifth Avenue and 59th Street, across from the Plaza Hotel at the southeast corner of Central Park."
+      },
+      {
+        "kind": "instagram",
+        "url": "https://www.instagram.com/reel/DgmC3efxtno/",
+        "label": "World's largest menorah at Grand Army Plaza",
+        "thumb": "assets/reel-thumbs/DgmC3efxtno.jpg",
+        "card_text": "The world's largest menorah is lighting up New York City!",
+        "card_type": "reel"
+      },
+      {
+        "kind": "text",
+        "html": "Hosted by the Lubavitch Youth Organization, the lighting is part of a nightly Hanukkah tradition at this corner dating back to 1977. This year the menorah is lit each night from December 4 to 11, with live music, dancing, sufganiyot, and chocolate gelt."
+      },
+      {
+        "kind": "text",
+        "html": "The menorah stands 36 feet tall including the shamash, with its lights at 32 feet, and weighs 4,000 pounds. Designed by Israeli artist Yaacov Agam, it is certified by Guinness World Records as the world's largest menorah. The current design first stood in Grand Army Plaza in 1986, making this year 40 years since its debut."
+      },
+      {
+        "kind": "text",
+        "html": "Marina filmed the crowd gathered around the glowing branches that night. Against the dark edge of Central Park, the menorah turns one of Midtown's busiest corners into a Hanukkah gathering place."
+      }
+    ]
+  },
+  {
     "id": "nyse-christmas-tree-lit-2026",
     "date": "2026-12-03",
     "type": "original coverage",
