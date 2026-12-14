@@ -5404,5 +5404,291 @@
       "Museum",
       "Ticketed"
     ]
+  },
+  {
+    "title": "LUMINISCENCE Christmas Edition at St. Patrick's Cathedral",
+    "months": [
+      "2026-11",
+      "2026-12",
+      "2027-01"
+    ],
+    "dateText": "Nov 18, 2026 - Jan 2, 2027",
+    "start": "2026-11-18",
+    "end": "2027-01-02",
+    "time": "Select evenings; session times vary by date",
+    "location": "St. Patrick's Cathedral, 631 Fifth Avenue, Midtown Manhattan",
+    "price": "Tickets from $44",
+    "why": "360-degree projections wash over the vaults and stone walls of St. Patrick's Cathedral in an immersive light and music show, with a Christmas edition adding carolers, seasonal projections and a live choir and orchestra on select nights.",
+    "goodFor": "Date nights, Christmas outings, Fifth Avenue visitors, photo spots",
+    "url": "https://luminiscence.com/new-york/",
+    "picks": true,
+    "tags": [
+      "Christmas",
+      "Lights",
+      "Experience",
+      "Photo spot",
+      "Date night",
+      "Family friendly",
+      "Indoor",
+      "Ticketed"
+    ]
+  },
+  {
+    "title": "Church of Sweden Julmarknad",
+    "months": [
+      "2026-11",
+      "2026-12"
+    ],
+    "dateText": "Nov 20 - Dec 20, 2026",
+    "start": "2026-11-20",
+    "end": "2026-12-20",
+    "time": "Wednesday-Saturday 12:00-6:00 PM; Sunday 12:30-4:00 PM",
+    "location": "Church of Sweden New York, 5 East 48th Street, Midtown Manhattan",
+    "price": "Free entry",
+    "why": "A cozy Swedish Christmas market tucked inside a Midtown church just off Fifth Avenue, with Dala horses, handmade ornaments, Nordic socks and candy, plus a cafe serving cardamom buns, saffron buns and Swedish meatballs.",
+    "goodFor": "Holiday shoppers, Scandinavian culture fans, Midtown visitors",
+    "url": "https://secretnyc.co/church-of-sweden-julmarknad-christmas-market-midtown-2026/",
+    "picks": true,
+    "tags": [
+      "Holiday market",
+      "Christmas",
+      "Cultural",
+      "Shopping",
+      "Family friendly",
+      "Free",
+      "Indoor",
+      "Photo spot"
+    ]
+  },
+  {
+    "title": "44th Annual Wreath Interpretations at the Arsenal Gallery",
+    "months": [
+      "2026-12",
+      "2027-01"
+    ],
+    "dateText": "Dec 4, 2026 - Jan 7, 2027",
+    "start": "2026-12-04",
+    "end": "2027-01-07",
+    "time": "Monday-Friday 9:00 AM - 5:00 PM; closed weekends and holidays",
+    "location": "Arsenal Gallery, 830 Fifth Avenue at East 64th Street, Central Park, Manhattan",
+    "price": "Free",
+    "why": "NYC Parks fills the Arsenal Gallery with 31 one-of-a-kind handmade wreaths built from unexpected materials like winter gloves, spray paint cans and salvaged wood, a Central Park holiday tradition since 1982.",
+    "goodFor": "Art lovers, Central Park visitors, holiday outings, photo spots",
+    "url": "https://www.nycgovparks.org/parks/central-park/events/2026/12/04/44th-annual-wreath-interpretations-at-the-arsenal-gallery",
+    "picks": false,
+    "tags": [
+      "Exhibition",
+      "Christmas",
+      "Art",
+      "Photo spot",
+      "Family friendly",
+      "Free",
+      "Indoor"
+    ]
+  },
+  {
+    "title": "Harlem Night Market at La Marqueta",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 5, 12 & 19, 2026",
+    "start": "2026-12-05",
+    "end": "2026-12-19",
+    "time": "Saturdays 3:00-7:00 PM",
+    "location": "La Marqueta, Park Avenue at East 111th to 115th Streets, East Harlem, Manhattan",
+    "price": "Free entry",
+    "why": "The Harlem Night Market returns under the Park Avenue Viaduct for three December Saturdays, with local makers, food, DJs and live music spread across La Marqueta, Lot 2 and the Urban Garden Center.",
+    "goodFor": "Holiday shoppers, food lovers, Harlem visitors, families",
+    "url": "https://www.harlemnightmarket.com/events/harlem-night-market",
+    "picks": true,
+    "tags": [
+      "Holiday market",
+      "Christmas",
+      "Food",
+      "Cultural",
+      "Family friendly",
+      "Free",
+      "Outdoor",
+      "Photo spot"
+    ]
+  },
+  {
+    "title": "Franco Vaccari: Exhibition in Real Time No. 4",
+    "months": [
+      "2026-12",
+      "2027-01",
+      "2027-02",
+      "2027-03"
+    ],
+    "dateText": "Dec 8, 2026 - Mar 7, 2027",
+    "start": "2026-12-08",
+    "end": "2027-03-07",
+    "time": "Tuesday-Sunday 11:00 AM - 6:00 PM; Thursdays until 9:00 PM; closed Mondays",
+    "location": "New Museum, 235 Bowery, Lower East Side, Manhattan",
+    "price": "Included with museum admission",
+    "why": "Visitors become the exhibition at the New Museum, stepping into an analog photobooth and pinning their portraits to the gallery wall in the first New York presentation of Franco Vaccari's participatory 1972 work.",
+    "goodFor": "Art lovers, photography fans, Lower East Side visitors, photo spots",
+    "url": "https://newmuseum.org/exhibitions",
+    "picks": false,
+    "tags": [
+      "Exhibition",
+      "Art",
+      "Photo spot",
+      "Family friendly",
+      "Indoor",
+      "Museum",
+      "Ticketed"
+    ]
+  },
+  {
+    "title": "Virgil Abloh: The Codes",
+    "months": [
+      "2026-12",
+      "2027-01"
+    ],
+    "dateText": "Dec 10, 2026 - Jan 18, 2027",
+    "start": "2026-12-10",
+    "end": "2027-01-18",
+    "time": "Timed entry; hours vary by day, closed Mondays",
+    "location": "The Shed, 545 West 30th Street, Hudson Yards, Manhattan",
+    "price": "Tickets $25; students, educators and under 18 admitted at no charge",
+    "why": "Nearly 1,000 objects from the Virgil Abloh Archive fill two galleries at The Shed, from Off-White and Louis Vuitton pieces to a recreation of his Paris office, in a major survey presented with Nike.",
+    "goodFor": "Fashion lovers, design fans, Hudson Yards visitors, photo spots",
+    "url": "https://virgilablohfoundation.com/the-codes",
+    "picks": true,
+    "tags": [
+      "Exhibition",
+      "Fashion",
+      "Art",
+      "Photo spot",
+      "Family friendly",
+      "Indoor",
+      "Ticketed"
+    ]
+  },
+  {
+    "title": "Kishmish NYC Pop-Up",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 11-20, 2026",
+    "start": "2026-12-11",
+    "end": "2026-12-20",
+    "time": "Daily 10:00 AM - 8:00 PM",
+    "location": "21 Spring Street, SoHo, Manhattan",
+    "price": "Free entry",
+    "why": "Independent fragrance house Kishmish debuts its fine fragrance collection in an immersive SoHo pop-up, with eight new perfumes alongside candles, incense and scented objects for the home.",
+    "goodFor": "Fragrance lovers, SoHo shoppers, holiday gift hunters",
+    "url": "https://shopkishmish.com/",
+    "picks": false,
+    "tags": [
+      "Pop-up",
+      "Shopping",
+      "Photo spot",
+      "Experience",
+      "Family friendly",
+      "Free",
+      "Indoor"
+    ]
+  },
+  {
+    "title": "Holiday Lights in the Stuy",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 12-31, 2026",
+    "start": "2026-12-12",
+    "end": "2026-12-31",
+    "time": "Evenings 5:00-9:00 PM; caroling and hot cocoa Dec 19, 7:00-8:00 PM",
+    "location": "Participating blocks in Bedford-Stuyvesant, Brooklyn; caroling on Putnam Avenue between Throop Avenue and Marcus Garvey Boulevard",
+    "price": "Free",
+    "why": "Bed-Stuy brownstones light up for a self-guided neighborhood stroll past festive home decorations and illuminated facades, with a caroling and hot cocoa gathering on Putnam Avenue on Dec 19.",
+    "goodFor": "Christmas lights fans, Brooklyn visitors, families, photo spots",
+    "url": "https://www.eventbrite.com/e/holiday-lights-in-the-stuy-bedstuy-holiday-decorating-experience-tickets-2006622231110",
+    "picks": false,
+    "tags": [
+      "Christmas",
+      "Lights",
+      "Photo spot",
+      "Date night",
+      "Family friendly",
+      "Free",
+      "Outdoor"
+    ]
+  },
+  {
+    "title": "POP MART Fifth Avenue Flagship Opening",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 18-20, 2026",
+    "start": "2026-12-18",
+    "end": "2026-12-20",
+    "time": "Opens Dec 18 at 10:00 AM; artist meet-and-greet Dec 20, 12:00-2:00 PM and 3:00-5:00 PM",
+    "location": "680 Fifth Avenue, Midtown Manhattan",
+    "price": "Free entry",
+    "why": "POP MART opens its first U.S. global flagship on Fifth Avenue with a ribbon cutting, exclusive product releases, mascot appearances and larger-than-life installations of THE MONSTERS, SKULLPANDA and other characters across two floors.",
+    "goodFor": "Collectors, families, Fifth Avenue shoppers, photo spots",
+    "url": "https://www.businesswire.com/news/home/20261211011938/en/POP-MART-to-Open-First-U.S.-Global-Flagship-on-Fifth-Avenue-in-New-York-City",
+    "picks": true,
+    "tags": [
+      "Pop-up",
+      "Shopping",
+      "Photo spot",
+      "Family friendly",
+      "Free",
+      "Indoor"
+    ]
+  },
+  {
+    "title": "MADE Bush Terminal Holiday Artisans Bazaar",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 19-20, 2026",
+    "start": "2026-12-19",
+    "end": "2026-12-20",
+    "time": "11:00 AM - 6:00 PM",
+    "location": "MADE Bush Terminal, Building A, 111 Longshore, Sunset Park, Brooklyn",
+    "price": "Free entry",
+    "why": "Brooklyn Pop-Up brings more than 50 artisans and artists indoors on the Sunset Park waterfront for a two-day holiday bazaar with music and family activities.",
+    "goodFor": "Holiday shoppers, local makers, Brooklyn visitors, families",
+    "url": "https://www.bwac.org/exhibition-content/made-bush-terminal-holiday-artisans-bazaar",
+    "picks": false,
+    "tags": [
+      "Holiday market",
+      "Christmas",
+      "Shopping",
+      "Family friendly",
+      "Free",
+      "Indoor",
+      "Photo spot"
+    ]
+  },
+  {
+    "title": "Make Music Winter",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 21, 2026",
+    "start": "2026-12-21",
+    "end": "2026-12-21",
+    "time": "Times vary by location; Flatfoot Flatbush parade 4:00-6:30 PM",
+    "location": "Locations across NYC, including Flatbush Avenue in Prospect Heights, Brooklyn, and Astor Place, Manhattan",
+    "price": "Free",
+    "why": "Free participatory parades and performances fill the winter solstice across the boroughs, from the Flatfoot Flatbush fiddle and dance parade in Brooklyn to ukulele caroling at Astor Place.",
+    "goodFor": "Music lovers, families, winter solstice celebrations, photo spots",
+    "url": "https://makemusicny.org/",
+    "picks": true,
+    "tags": [
+      "Parade",
+      "Cultural",
+      "Christmas",
+      "Photo spot",
+      "City event",
+      "Family friendly",
+      "Free",
+      "Outdoor"
+    ]
   }
 ]
