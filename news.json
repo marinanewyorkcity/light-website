@@ -33,9 +33,14 @@
       },
       {
         "kind": "text",
+        "html": "<small>Cover image: Roy Lichtenstein, <em>Bellagio Hotel Mural: Still Life with Reclining Nude (Study)</em>, 1997. Whitney Museum of American Art, New York; The Roy Lichtenstein Study Collection, gift of the Roy Lichtenstein Foundation. © Estate of Roy Lichtenstein, all rights reserved.</small>"
+      },
+      {
+        "kind": "text",
         "html": "Planning a New York visit? See what is on this week on the <a href=\"/nyc-events\">NYC events page</a>, and read next: <a href=\"/news/lightscape-brooklyn-botanic-garden-2026\">Lightscape Returns to Brooklyn Botanic Garden</a> and <a href=\"/news/herald-square-holiday-fair-2026\">Herald Square Holiday Fair Returns to Broadway</a>."
       }
-    ]
+    ],
+    "cover": "assets/news-covers/roy-lichtenstein-community-mural-moynihan-2026.jpg"
   },
   {
     "id": "chabad-midtown-ice-menorah-fifth-avenue-2026",
