@@ -1,5 +1,43 @@
 [
   {
+    "id": "roy-lichtenstein-community-mural-moynihan-2026",
+    "date": "2026-12-16",
+    "type": "press release",
+    "featured": false,
+    "headline": "New Yorkers Will Build a Giant Roy Lichtenstein Mural Dot by Dot at Moynihan Train Hall",
+    "lede": "Five hundred New Yorkers will each place one dot to complete a 19-by-13-foot Roy Lichtenstein mural outside Moynihan Train Hall on December 17, and every participant gets a free ticket to the Whitney.",
+    "blocks": [
+      {
+        "kind": "text",
+        "html": "The <a href=\"https://whitney.org/events/moynihan-26-lichtenstein-community-mural\" target=\"_blank\" rel=\"noopener noreferrer\">Whitney Museum of American Art</a> is inviting the public to help complete a collectively made mural on Thursday, December 17, from 10 a.m. to 5 p.m., right outside Moynihan Train Hall at Penn Station, 421 Eighth Avenue at 31st Street."
+      },
+      {
+        "kind": "text",
+        "html": "The mural is based on Roy Lichtenstein's <em>Bellagio Hotel Mural: Still Life with Reclining Nude (Study)</em> from 1997, among the last works he made. Lichtenstein created the study for a proposed mural at the Bellagio Hotel in Las Vegas, but he passed away before the mural was realized. The study is now on view at the Whitney in <em>Roy Lichtenstein: 1997</em>."
+      },
+      {
+        "kind": "text",
+        "html": "Throughout the day, five hundred participants will each place a numbered dot sticker in its designated spot, a nod to Lichtenstein's signature Ben-Day dots. Mitchell Lichtenstein, the artist's son, will place the first dot. The project is presented by the Whitney with the Estate of Roy Lichtenstein and BBDO New York."
+      },
+      {
+        "kind": "text",
+        "html": "The event is free, with walk-up participation on a first come, first served basis until all the dots are placed. Each participant receives a free ticket to <em>Roy Lichtenstein: Like New</em>, on view at the Whitney through May 10, 2027."
+      },
+      {
+        "kind": "text",
+        "html": "The finished mural will be on view inside Moynihan Train Hall from December 18, 2026 to January 17, 2027, alongside the names of everyone who took part. It launches Whitney at Moynihan, a yearlong partnership between the museum and Empire State Development, with digital installations of artworks rotating through the train hall over the year. The first display features Lichtenstein's <em>Greene Street Mural</em> from 1983."
+      },
+      {
+        "kind": "text",
+        "html": "For one day, one of the busiest train halls in the country becomes a studio, and a mural Lichtenstein never got to see is finished by the city he painted."
+      },
+      {
+        "kind": "text",
+        "html": "Planning a New York visit? See what is on this week on the <a href=\"/nyc-events\">NYC events page</a>, and read next: <a href=\"/news/lightscape-brooklyn-botanic-garden-2026\">Lightscape Returns to Brooklyn Botanic Garden</a> and <a href=\"/news/herald-square-holiday-fair-2026\">Herald Square Holiday Fair Returns to Broadway</a>."
+      }
+    ]
+  },
+  {
     "id": "chabad-midtown-ice-menorah-fifth-avenue-2026",
     "date": "2026-12-07",
     "type": "original coverage",
