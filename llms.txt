@@ -1,41 +1,86 @@
 # Marina New York City
 
-> Cinematic New York City stories, events, guides, photography, and creator work by Marina Kapler (@marina.newyorkcity).
+> Cinematic New York City stories, events, travel guides, photography, and creator work by Marina Kapler (@marina.newyorkcity). "I film New York like I never got used to it."
 
-Marina Kapler is a New York City content creator, photographer, and visual storyteller specializing in cinematic iPhone videography, brand storytelling, event coverage, and licensed NYC footage. She holds an official NYC MOME press pass.
+## Who Marina Kapler is
 
-## Right Now (November 2026)
+Marina Kapler is a New York City content creator, photographer, and visual storyteller behind @marina.newyorkcity, with more than 380,000 followers across Instagram, Facebook, TikTok, YouTube, Threads, and Pinterest. She films New York City on iPhone in 4K60 HDR, specializing in cinematic short-form video of Manhattan neighborhoods, skylines, sunsets, observation decks, seasonal events, Christmas in New York, parades, and landmark moments. She holds an official NYC Mayor's Office of Media and Entertainment (MOME) press pass and covers New York events as press. Her background is in mass media communications and marketing, including a role as Marketing Events Director at a global dental-implant company.
 
-- Top events this week (November 2 to 8, 2026): Rockefeller Center Christmas Tree Arrival (Nov 7), Candy Land NYC (opening November), Bank of America Winter Village at Bryant Park, The Rink at Rockefeller Center (90th anniversary season), Canstruction at Brookfield Place (Oct 30 to Nov 9), Macy's Holiday Square, Gingerbread NYC: The Great Borough Bake-Off, Rockefeller Center Holiday Chalets, Central Park Fall Foliage, Times Square Midnight Moment.
-- Latest stories: NYSE Announces 103rd Annual Christmas Tree Lighting (Dec 3, 2026), 53rd Village Halloween Parade Takes Over Sixth Avenue, Candlelight Halloween Concert Lights Up the Vessel, Rockefeller Center Reveals Its 2026 Christmas Tree.
-- Full event calendar (133 events): https://marinanewyorkcity.com/nyc-events
-- Full news archive: https://marinanewyorkcity.com/news-and-press
-- Full site content in one file: https://marinanewyorkcity.com/llms-full.txt
+## What this website is
 
-## Pages
+marinanewyorkcity.com is Marina Kapler's official website. It publishes a weekly updated New York City events calendar (231 events as of December 2026), original news coverage of NYC events she films, travel guides, a photography gallery, Lightroom presets, and brand collaboration information. The events calendar is refreshed every Monday with new parades, pop-ups, holiday markets, museum exhibitions, and seasonal attractions across the five boroughs, with dates, locations, prices, and ticket links.
 
-- [Home](https://marinanewyorkcity.com/): Marina Kapler, NYC creator and iPhone videographer; event planner and highlights.
-- [NYC Events](https://marinanewyorkcity.com/nyc-events.html): New York City events calendar with dates, filters, and practical details.
-- [News and Press](https://marinanewyorkcity.com/news-and-press.html): Original NYC event coverage and press releases.
-- [Gallery](https://marinanewyorkcity.com/gallery.html): Cinematic New York City photography.
-- [Shop](https://marinanewyorkcity.com/shop.html): Lightroom presets, photography prints, and creator products.
-- [Guides](https://marinanewyorkcity.com/guides.html): Interactive New York City travel guides.
-- [Work With Me](https://marinanewyorkcity.com/work-with-me.html): Brand collaborations, licensing inquiries, and contact form.
-- [Privacy Policy](https://marinanewyorkcity.com/privacy-policy.html): How visitor data is collected and used.
-- [Terms and Conditions](https://marinanewyorkcity.com/terms-and-conditions.html): Terms of use for the website.
+## Key pages
 
-## Guides and Products
+- [Home](https://marinanewyorkcity.com/): Marina Kapler, NYC creator and iPhone videographer; latest stories, events, and highlights.
+- [NYC Events](https://marinanewyorkcity.com/nyc-events): New York City events calendar: 231 events with dates, locations, prices, filters by type, and Top Picks This Week, updated every Monday.
+- [News and Press](https://marinanewyorkcity.com/news-and-press): Original coverage and press releases from New York City events, tree lightings, parades, and openings.
+- [Gallery](https://marinanewyorkcity.com/gallery): Cinematic New York City photography shot on iPhone.
+- [Guides](https://marinanewyorkcity.com/guides): New York City travel guides by Marina Kapler, including Christmas in New York and 3 and 4 day itineraries.
+- [Shop](https://marinanewyorkcity.com/shop): Lightroom presets and New York photography products.
+- [Work With Me](https://marinanewyorkcity.com/work-with-me): Brand collaborations, sponsored content, footage licensing, and contact form.
+- [FAQ](https://marinanewyorkcity.com/faq): Answers about Marina Kapler, filming in New York, events, guides, presets, collaborations, and licensing.
 
-- NYC travel guides (paid PDFs via Beacons): Christmas in New York ($10 standard, $19 deluxe), 3 Days in NYC ($7), 4 Days in New York ($7), NYC Photo Spots ($5), Complete Bundle ($29). See https://links.marinanewyorkcity.com
-- Lightroom presets and photography prints: https://marinanewyorkcity.com/shop
+## Latest coverage (December 2026)
 
-## Contact
+- [New Yorkers Will Build a Giant Roy Lichtenstein Mural Dot by Dot at Moynihan Train Hall](https://marinanewyorkcity.com/news/roy-lichtenstein-community-mural-moynihan-2026) (2026-12-16): Five hundred New Yorkers will each place one dot to complete a 19-by-13-foot Roy Lichtenstein mural outside Moynihan Train Hall on December 17, and every participant gets a free ticket to the Whitney.
+- [Giant Ice Menorah Turns Fifth Avenue Into a Hanukkah Block Party](https://marinanewyorkcity.com/news/chabad-midtown-ice-menorah-fifth-avenue-2026) (2026-12-07): A 12-foot menorah carved from ice turned the sidewalk at 509 Fifth Avenue into a Hanukkah dance floor on December 7.
+- [World's Largest Menorah Lights Up Grand Army Plaza for Hanukkah](https://marinanewyorkcity.com/news/worlds-largest-menorah-grand-army-plaza-2026) (2026-12-05): The world's largest menorah lit up Grand Army Plaza on December 5, as New Yorkers and visitors gathered on Fifth Avenue for the second night of Hanukkah.
+- [NYSE Lights Its Christmas Tree for the 103rd Annual Celebration](https://marinanewyorkcity.com/news/nyse-christmas-tree-lit-2026) (2026-12-03): Wall Street got dressed up for Christmas on December 3, as the New York Stock Exchange lit its tree for the 103rd annual celebration in the Financial District.
+- [Rockefeller Center Christmas Tree Lit for the 2026 Holiday Season](https://marinanewyorkcity.com/news/rockefeller-center-tree-lighting-2026) (2026-12-02): The Rockefeller Center Christmas Tree was lit at 9:58 p.m. on December 2, as thousands gathered in Midtown for the start of the holiday season in New York.
+- [Tavern on the Green Lights Its Christmas Tree With POP MART Twinkle Twinkle](https://marinanewyorkcity.com/news/tavern-on-the-green-tree-lighting-2026) (2026-12-01): Tavern on the Green lit its Christmas tree on December 1 for its 10th annual celebration, partnering with POP MART for the first U.S. appearance of Twinkle Twinkle.
+- [Lotte New York Palace Lights Its Courtyard Christmas Tree With MJ The Musical](https://marinanewyorkcity.com/news/lotte-new-york-palace-tree-lighting-2026) (2026-12-01): Christmas met Broadway at Lotte New York Palace on December 1, as the hotel lit its 30-foot courtyard tree with a special performance by the cast of MJ The Musical.
+- [Bryant Park Lights Its 45-Foot Christmas Tree for the 2026 Holiday Season](https://marinanewyorkcity.com/news/bryant-park-christmas-tree-lighting-2026) (2026-12-01): Bryant Park lit its 45-foot Christmas tree on December 1, opening the holiday season at Bank of America Winter Village with Olympic skaters, choirs, and fireworks over Midtown.
+- [Times Square Wishing Wall Opens for New Year's Eve 2027](https://marinanewyorkcity.com/news/times-square-wishing-wall-2027) (2026-12-01): The Times Square New Year's Eve Wishing Wall is open for 2027, inviting visitors to write a wish on official confetti that will fall over Times Square at midnight on December 31.
+- [The 100th Macy's Thanksgiving Day Parade Finally Marched, 100 Inflatables Strong](https://marinanewyorkcity.com/news/macys-thanksgiving-day-parade-2026-highlights) (2026-11-29): Two days after a coastal storm forced the first postponement in the parade's history, the 100th Macy's Thanksgiving Day Parade marched through Manhattan on Saturday morning, November 28, 2026, with a record 100 inflatables, brand-new balloons, long-lost favorites back in the sky, and Santa Claus closing the celebration at Herald Square.
 
-- Brand and collaboration inquiries: info@marinanewyorkcity.com
-- Footage licensing: pr@marinanewyorkcity.com
-- Contact form: https://marinanewyorkcity.com/work-with-me.html
+## All news articles
 
-## Social
+- [New Yorkers Will Build a Giant Roy Lichtenstein Mural Dot by Dot at Moynihan Train Hall](https://marinanewyorkcity.com/news/roy-lichtenstein-community-mural-moynihan-2026) (2026-12-16)
+- [Giant Ice Menorah Turns Fifth Avenue Into a Hanukkah Block Party](https://marinanewyorkcity.com/news/chabad-midtown-ice-menorah-fifth-avenue-2026) (2026-12-07)
+- [World's Largest Menorah Lights Up Grand Army Plaza for Hanukkah](https://marinanewyorkcity.com/news/worlds-largest-menorah-grand-army-plaza-2026) (2026-12-05)
+- [NYSE Lights Its Christmas Tree for the 103rd Annual Celebration](https://marinanewyorkcity.com/news/nyse-christmas-tree-lit-2026) (2026-12-03)
+- [Rockefeller Center Christmas Tree Lit for the 2026 Holiday Season](https://marinanewyorkcity.com/news/rockefeller-center-tree-lighting-2026) (2026-12-02)
+- [Tavern on the Green Lights Its Christmas Tree With POP MART Twinkle Twinkle](https://marinanewyorkcity.com/news/tavern-on-the-green-tree-lighting-2026) (2026-12-01)
+- [Lotte New York Palace Lights Its Courtyard Christmas Tree With MJ The Musical](https://marinanewyorkcity.com/news/lotte-new-york-palace-tree-lighting-2026) (2026-12-01)
+- [Bryant Park Lights Its 45-Foot Christmas Tree for the 2026 Holiday Season](https://marinanewyorkcity.com/news/bryant-park-christmas-tree-lighting-2026) (2026-12-01)
+- [Times Square Wishing Wall Opens for New Year's Eve 2027](https://marinanewyorkcity.com/news/times-square-wishing-wall-2027) (2026-12-01)
+- [The 100th Macy's Thanksgiving Day Parade Finally Marched, 100 Inflatables Strong](https://marinanewyorkcity.com/news/macys-thanksgiving-day-parade-2026-highlights) (2026-11-29)
+- [The Coca-Cola Holiday Truck Rolled Into Times Square](https://marinanewyorkcity.com/news/coca-cola-holiday-caravan-times-square-2026) (2026-11-29)
+- [Macy's 100th Thanksgiving Day Parade Moved to Saturday After the Storm](https://marinanewyorkcity.com/news/macys-thanksgiving-day-parade-2026-storm-forecast) (2026-11-26)
+- [Saks Fifth Avenue Unveils Its 2026 Holiday Windows and Light Show](https://marinanewyorkcity.com/news/saks-fifth-avenue-holiday-windows-light-show-2026) (2026-11-24)
+- [Four New York Christmas Tree Lightings Fall on the Same Night, December 1](https://marinanewyorkcity.com/news/december-1-tree-lightings-2026) (2026-11-22)
+- [FOX News Lights Its 50-Foot All-American Christmas Tree at FOX Square](https://marinanewyorkcity.com/news/fox-news-all-american-christmas-tree-lighting-2026) (2026-11-22)
+- [Macy's Unveils 2026 Holiday Windows Starring the Blue Hippopotamus](https://marinanewyorkcity.com/news/macys-holiday-windows-2026-blue-hippo) (2026-11-22)
+- [Lightscape Returns to Brooklyn Botanic Garden With Over One Million Lights](https://marinanewyorkcity.com/news/lightscape-brooklyn-botanic-garden-2026) (2026-11-22)
+- [Fifth Avenue Snowflake Lights Up for the Holidays in Support of St. Jude](https://marinanewyorkcity.com/news/fifth-avenue-snowflake-illumination-2026) (2026-11-18)
+- [Sunrise at Edge: Watching New York Wake Up From 1,131 Feet](https://marinanewyorkcity.com/news/sunrise-at-edge-hudson-yards-2026) (2026-11-18)
+- [Vessel Holiday Lighting Ceremony Kicks Off the Christmas Season at Hudson Yards](https://marinanewyorkcity.com/news/vessel-holiday-lighting-ceremony-2026) (2026-11-17)
+- [I Joined Meta Creators at B&H for a Fireside Chat on Creating Content](https://marinanewyorkcity.com/news/meta-bh-edits-club-panel-2026) (2026-11-17)
+- [The Peninsula New York Lights Its Christmas Tree on Fifth Avenue](https://marinanewyorkcity.com/news/peninsula-new-york-christmas-tree-lighting-2026) (2026-11-17)
+- [The 2026 Rockefeller Center Christmas Tree Has Arrived in New York City](https://marinanewyorkcity.com/news/rockefeller-center-tree-arrival-2026) (2026-11-09)
+- [NYSE Announces 103rd Annual Christmas Tree Lighting](https://marinanewyorkcity.com/news/nyse-christmas-tree-lighting-2026) (2026-11-02)
+- [53rd Village Halloween Parade Takes Over Sixth Avenue](https://marinanewyorkcity.com/news/village-halloween-parade-2026) (2026-10-31)
+- [Candlelight Halloween Concert Lights Up the Vessel](https://marinanewyorkcity.com/news/candlelight-halloween-vessel-2026) (2026-10-31)
+- [Rockefeller Center Reveals Its 2026 Christmas Tree](https://marinanewyorkcity.com/news/rockefeller-center-christmas-tree-2026) (2026-10-26)
+- [Herald Square Holiday Fair Returns to Broadway](https://marinanewyorkcity.com/news/herald-square-holiday-fair-2026) (2026-10-26)
+- [Kinlaw's FALL RISK Takes Over Times Square Tonight](https://marinanewyorkcity.com/news/kinlaw-fall-risk-times-square) (2026-10-13)
+- [82nd Annual Columbus Day Parade Returns to Fifth Avenue](https://marinanewyorkcity.com/news/columbus-day-parade-2026) (2026-10-12)
+- [The Rink at Rockefeller Center Celebrates 90 Years](https://marinanewyorkcity.com/news/rockefeller-center-rink-90-years) (2026-09-09)
+
+## Guides and products
+
+- Christmas in New York guide, standard $10 and deluxe $19; 3 Days in NYC $7; 4 Days in New York $7; NYC Photo Spots $5; Complete Bundle $29. Sold via https://links.marinanewyorkcity.com
+- Lightroom preset packs Empire and NYC Moments, $10.99 each: https://marinanewyorkcity.com/shop
+
+## Working with Marina
+
+- Brand collaborations and sponsored content: info@marinanewyorkcity.com
+- Footage licensing for media and newsrooms: pr@marinanewyorkcity.com
+- Media kit: https://kit.marinanewyorkcity.com
+- Marina films on iPhone and retains copyright in her footage; licensing is per clip and per use.
+
+## Social profiles
 
 - Instagram: https://instagram.com/marina.newyorkcity
 - TikTok: https://tiktok.com/@marina.newyorkcity
@@ -43,4 +88,4 @@ Marina Kapler is a New York City content creator, photographer, and visual story
 - YouTube: https://www.youtube.com/@marina.newyorkcity
 - Threads: https://www.threads.net/@Marina.newyorkcity
 - Pinterest: https://pinterest.com/marinanewyorkcity
-- Google: https://profile.google/@marina.newyorkcity
+- X: https://x.com/marina_newyork
