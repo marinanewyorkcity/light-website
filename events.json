@@ -5690,5 +5690,158 @@
       "Free",
       "Outdoor"
     ]
+  },
+  {
+    "title": "Emma Kohlmann x HAY Pop-Up at Design Within Reach SoHo",
+    "months": [
+      "2026-12",
+      "2027-01",
+      "2027-02",
+      "2027-03"
+    ],
+    "dateText": "Dec 10, 2026 - Mar 10, 2027",
+    "start": "2026-12-10",
+    "end": "2027-03-10",
+    "time": "Mon-Sat 10:00 AM-6:00 PM, Sun 12:00-6:00 PM",
+    "location": "Design Within Reach SoHo, 150 Greene Street, SoHo, Manhattan",
+    "price": "Free entry",
+    "why": "A shoppable art installation built around Emma Kohlmann's colorful La Pittura tabletop collection for HAY, set as a festive dinner party with a hand-painted mural by the artist across the Greene Street windows.",
+    "goodFor": "Design lovers, SoHo shoppers, photo spots",
+    "url": "https://news.millerknoll.com/2026-12-14-Design-Within-Reach-Unveils-Emma-Kohlmann-Pop-Up-in-SoHo?asPDF=1",
+    "picks": true,
+    "tags": [
+      "Pop-up",
+      "Art",
+      "Design",
+      "Photo spot",
+      "Family friendly",
+      "Free",
+      "Indoor"
+    ]
+  },
+  {
+    "title": "KOID HUB Humanoid Robotics Showroom",
+    "months": [
+      "2026-11",
+      "2026-12",
+      "2027-01"
+    ],
+    "dateText": "Nov 27, 2026 - Jan 15, 2027",
+    "start": "2026-11-27",
+    "end": "2027-01-15",
+    "time": "Fri-Sun 12:00-7:00 PM; Mon-Thu by appointment",
+    "location": "73 Spring Street, SoHo, Manhattan",
+    "price": "Free entry",
+    "why": "An interactive SoHo showroom where visitors can see and talk with humanoid robots from 16 exhibitors, including Engineered Arts' Ameca, with live demos through mid-January.",
+    "goodFor": "Tech fans, families, SoHo visitors, photo spots",
+    "url": "https://wisevoter.com/world/us/ny/new-york-city/2026/12/11/koid-hub-humanoid-robotics-showroom-soho",
+    "picks": true,
+    "tags": [
+      "Pop-up",
+      "Experience",
+      "Photo spot",
+      "Family friendly",
+      "Free",
+      "Indoor"
+    ]
+  },
+  {
+    "title": "Celebrate Kwanzaa at Brooklyn Children's Museum",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 26-30, 2026",
+    "start": "2026-12-26",
+    "end": "2026-12-30",
+    "time": "10:00 AM-5:00 PM daily",
+    "location": "Brooklyn Children's Museum, 145 Brooklyn Avenue, Crown Heights, Brooklyn",
+    "price": "$15 general admission; children under 1 at no charge",
+    "why": "The museum's 19th annual Kwanzaa festival marks 60 years of Kwanzaa with daily candle lightings, Asase Yaa dance and drumming performances and workshops, storytelling, art activities and a Black-owned artisan market on the opening weekend.",
+    "goodFor": "Families, culture seekers, Brooklyn visitors",
+    "url": "https://www.brooklynkids.org/wp-content/uploads/2026/12/PRESS-RELEASE-Celebrate-Kwanzaa-December-2026.pdf",
+    "picks": true,
+    "tags": [
+      "Cultural",
+      "Festival",
+      "Family friendly",
+      "Museum",
+      "Indoor",
+      "Ticketed"
+    ]
+  },
+  {
+    "title": "Good Riddance Day in Times Square",
+    "months": [
+      "2026-12"
+    ],
+    "dateText": "Dec 28, 2026",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "11:00 AM-12:00 PM",
+    "location": "Broadway Pedestrian Plaza between 42nd and 43rd Streets, Times Square, Manhattan",
+    "price": "Free",
+    "why": "Times Square's annual pre-New Year ritual invites New Yorkers to write down what they are leaving behind in 2026 on official postcards for the Good Riddance Mailbox, hosted this year by Jonathan Bennett beside the Giving 4th Airstream.",
+    "goodFor": "New Year traditions, Times Square visitors, photo spots",
+    "url": "https://events.humanitix.com/good-riddance-day-2026",
+    "picks": true,
+    "tags": [
+      "City event",
+      "Christmas",
+      "Photo spot",
+      "Family friendly",
+      "Free",
+      "Outdoor"
+    ]
+  },
+  {
+    "title": "Figures of Architecture: A Living Archive of Grotesques and Mascaron Ornamentation",
+    "months": [
+      "2027-01",
+      "2027-02",
+      "2027-03"
+    ],
+    "dateText": "Jan 14 - Mar 27, 2027",
+    "start": "2027-01-14",
+    "end": "2027-03-27",
+    "time": "Gallery hours vary; opening reception Jan 14, 6:00-8:00 PM",
+    "location": "Center for Architecture, 536 LaGuardia Place, Greenwich Village, Manhattan",
+    "price": "Free",
+    "why": "More than 500 gargoyles, chimeras, keystones and mascarons photographed on New York buildings come off the facades and into the gallery, with 3D-printed facsimiles and new grotesques from an open call.",
+    "goodFor": "Architecture lovers, photographers, Greenwich Village visitors, photo spots",
+    "url": "https://www.centerforarchitecture.org/exhibitions/figures-of-architecture/",
+    "picks": true,
+    "tags": [
+      "Exhibition",
+      "Art",
+      "Architecture",
+      "Photo spot",
+      "Family friendly",
+      "Free",
+      "Indoor"
+    ]
+  },
+  {
+    "title": "The Winter Show",
+    "months": [
+      "2027-01"
+    ],
+    "dateText": "Jan 22-31, 2027",
+    "start": "2027-01-22",
+    "end": "2027-01-31",
+    "time": "Opens daily at 12:00 PM; closing times vary by day",
+    "location": "Park Avenue Armory, 643 Park Avenue, Upper East Side, Manhattan",
+    "price": "$45 general admission; students $25; free under 12",
+    "why": "America's premier art, antiques and design fair fills the Park Avenue Armory with more than 70 dealers showing paintings, sculpture, furniture, jewelry and rare books spanning 5,000 years, benefiting East Side House Settlement.",
+    "goodFor": "Art and design lovers, collectors, Upper East Side visitors",
+    "url": "https://www.thewintershow.org/tickets",
+    "picks": false,
+    "tags": [
+      "Art",
+      "Design",
+      "Shopping",
+      "Family friendly",
+      "Indoor",
+      "Ticketed"
+    ]
   }
 ]
