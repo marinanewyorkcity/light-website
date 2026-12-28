@@ -1,5 +1,60 @@
 [
  {
+  "id": "waterford-crystals-times-square-2027",
+  "date": "2026-12-27",
+  "type": "press release",
+  "featured": false,
+  "headline": "2027 Waterford Crystals Revealed for the Times Square New Year's Eve Ball",
+  "lede": "Four days before midnight, One Times Square and the Times Square Alliance revealed the 2027 Waterford crystal designs for the Constellation Ball, celebrating Infinite Love, Infinite Friendship, and Infinite Adventure.",
+  "blocks": [
+   {
+    "kind": "text",
+    "html": "One Times Square and the <a href=\"https://www.timessquarenyc.org\" target=\"_blank\" rel=\"noopener noreferrer\">Times Square Alliance</a>, co-organizers of Times Square New Year's Eve, revealed the designs on December 27, 2026. The 2027 crystals are the third installment of Waterford's Infinite Edition, a multi-year series created for the Ball and launched in 2025 with Infinite Joy, Infinite Light, and Infinite Beginnings."
+   },
+   {
+    "kind": "instagram",
+    "url": "https://www.instagram.com/reel/Dhdml5bM4_y/",
+    "label": "2027 Waterford crystals at One Times Square",
+    "thumb": "assets/reel-thumbs/Dhdml5bM4_y.jpg",
+    "card_text": "Only 4 days until New Year's Eve in New York City.",
+    "card_type": "reel"
+   },
+   {
+    "kind": "text",
+    "html": "The Constellation Ball, which debuted in November 2025, measures 12.5 feet in diameter, weighs 12,350 pounds, and is adorned with 5,280 Waterford crystals and LED light pucks, nearly double the previous Ball. For the first time the crystals are circular, in three sizes, 1.5 inch, 3 inch, and 4 inch, each with its own design that changes annually and is installed anew each year."
+   },
+   {
+    "kind": "text",
+    "html": "Crafted to reflect light from every angle, the 2027 designs capture the spirit of a new year: the love that inspires us, the connections that enrich our lives, and the adventures yet to unfold. When the countdown reaches midnight, the Ball shines as a symbol of hope, renewal, and the infinite possibilities that await us all."
+   },
+   {
+    "kind": "text",
+    "html": "\"There's nothing like being in Times Square on New Year's Eve, surrounded by people from all over the world who came to celebrate together,\" said Jonathan Bennett, host of Times Square New Year's Eve. \"That's what these crystals capture for me: love, friendship and a little bit of adventure, and I can't wait to see them shine at midnight.\""
+   },
+   {
+    "kind": "text",
+    "html": "\"More than a century after it first dropped, this year's crystals add a new chapter to its story,\" said Tom Harris, President of the Times Square Alliance. \"Installing the first crystals is a special moment for our team as it means the countdown to New Year's Eve is officially underway.\""
+   },
+   {
+    "kind": "text",
+    "html": "\"Our 2027 designs celebrate the connections and experiences that give every new year its meaning,\" said Bentley Hardwick, President of Vita Americas. \"Each crystal reflects the precision and artistry our craftspeople have perfected over generations.\""
+   },
+   {
+    "kind": "text",
+    "html": "Visitors can see the Ball up close through the Times Square New Year's Eve Ball Experience at <a href=\"https://onetimessquare.com\" target=\"_blank\" rel=\"noopener noreferrer\">One Times Square</a>, with a photo moment beside the star of New Year's Eve. The Premium Ball Experience adds a special Waterford crystal keepsake to take home. The building also offers the Skywalk Viewing Deck on the 19th floor with 360 degree views, open all year."
+   },
+   {
+    "kind": "text",
+    "html": "When the countdown reaches midnight on December 31, those 5,280 crystals will shine over Times Square as a symbol of hope, renewal, and everything the new year might bring. It is the one night when the whole world watches the same light fall over New York, and this year that light carries love, friendship, and adventure with it."
+   },
+   {
+    "kind": "text",
+    "html": "Planning a New York visit? See what is on this week on the <a href=\"/nyc-events\">NYC events page</a>, and read next: <a href=\"/new-year-in-new-york\">New Year in New York guide</a> and <a href=\"/news/times-square-wishing-wall-2027\">the Times Square Wishing Wall</a>."
+   }
+  ],
+  "cover": "assets/news-covers/waterford-crystals-2027.jpg"
+ },
+ {
   "id": "winteramble-lincoln-square-2026",
   "date": "2026-12-21",
   "type": "original coverage",
