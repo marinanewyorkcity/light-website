@@ -1,45 +1,45 @@
 {
- "weekLabel": "December 21 to 27, 2026",
- "picks": [
-  {
-   "title": "Make Music Winter",
-   "dateText": "Dec 21, 2026"
-  },
-  {
-   "title": "Grand Central Holiday Fair",
-   "dateText": "Through Dec 24, 2026"
-  },
-  {
-   "title": "Union Square Holiday Market",
-   "dateText": "Through Dec 24, 2026"
-  },
-  {
-   "title": "Washington Square Christmas Eve Caroling",
-   "dateText": "Dec 24, 2026"
-  },
-  {
-   "title": "Celebrate Kwanzaa at Brooklyn Children's Museum",
-   "dateText": "Dec 26-30, 2026"
-  },
-  {
-   "title": "Holiday Nostalgia Rides",
-   "dateText": "Dec 27, 2026"
-  },
-  {
-   "title": "Dyker Heights Christmas Lights",
-   "dateText": "Through Dec 31, 2026"
-  },
-  {
-   "title": "Rockefeller Center Christmas Tree Lighting",
-   "dateText": "Tree on view through Jan 9, 2027"
-  },
-  {
-   "title": "KOID HUB Humanoid Robotics Showroom",
-   "dateText": "Through Jan 15, 2027"
-  },
-  {
-   "title": "LUMINISCENCE Christmas Edition at St. Patrick's Cathedral",
-   "dateText": "Through Jan 2, 2027"
-  }
- ]
+  "weekLabel": "December 28, 2026 to January 3, 2027",
+  "picks": [
+    {
+      "title": "Good Riddance Day in Times Square",
+      "dateText": "Dec 28, 2026"
+    },
+    {
+      "title": "Times Square New Year's Eve Wishing Wall",
+      "dateText": "Through Dec 29, 2026"
+    },
+    {
+      "title": "Celebrate Kwanzaa at Brooklyn Children's Museum",
+      "dateText": "Through Dec 30, 2026"
+    },
+    {
+      "title": "Dyker Heights Christmas Lights",
+      "dateText": "Through Dec 31, 2026"
+    },
+    {
+      "title": "Times Square New Year's Eve",
+      "dateText": "Dec 31, 2026"
+    },
+    {
+      "title": "Central Park New Year's Eve Fireworks",
+      "dateText": "Dec 31, 2026"
+    },
+    {
+      "title": "Coney Island Polar Bear Plunge",
+      "dateText": "Jan 1, 2027"
+    },
+    {
+      "title": "LUMINISCENCE Christmas Edition at St. Patrick's Cathedral",
+      "dateText": "Through Jan 2, 2027"
+    },
+    {
+      "title": "Bryant Park Holiday Shops",
+      "dateText": "Through Jan 3, 2027"
+    },
+    {
+      "title": "Lightscape",
+      "dateText": "Through Jan 3, 2027"
+    }
+  ]
 }
