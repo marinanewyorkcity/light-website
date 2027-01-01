@@ -1508,5 +1508,29 @@
     "html": "Planning a New York visit? See what is on this week on the <a href=\"/nyc-events\">NYC events page</a>, and read next: <a href=\"/news/rockefeller-center-tree-lighting-2026\">Rockefeller Center Christmas Tree Lit for the 2026 Holiday Season</a> and <a href=\"/news/rockefeller-center-christmas-tree-2026\">Rockefeller Center Reveals Its 2026 Christmas Tree</a>."
    }
   ]
+ },
+ {
+  "id": "happy-new-year-2027-times-square",
+  "date": "2027-01-01",
+  "type": "original coverage",
+  "headline": "Happy New Year 2027 from Times Square",
+  "lede": "The Ball dropped over One Times Square at midnight, confetti fell over Broadway, and 2027 began in the middle of Manhattan.",
+  "cover": "assets/news-covers/waterford-crystals-2027.jpg",
+  "blocks": [
+   {
+    "kind": "text",
+    "html": "<p>Happy New Year 2027 from Times Square, New York City.</p><p>The Ball dropped over One Times Square at midnight, confetti fell over Broadway, and the pens that had been filling since the afternoon finally got the moment they waited for. People were in place from 3:30 p.m., when the pens opened and the crowd ran in for a spot. By 4:30 p.m. the front pens were already full.</p>"
+   },
+   {
+    "kind": "instagram",
+    "url": "https://www.instagram.com/reel/Dhdml5bM4_y/",
+    "thumb": "assets/reel-thumbs/Dhdml5bM4_y.jpg",
+    "label": "The 2027 Waterford crystals on the Times Square Ball"
+   },
+   {
+    "kind": "text",
+    "html": "<p>This was the first New Year with the new Constellation Ball, 12.5 feet across, 12,350 pounds, with 5,280 Waterford crystals. The 2027 crystals were installed on December 27, the confetti was tested on December 29, and the Ball was raised in the test on December 30. Last night all of it came together over the same few blocks of Broadway.</p><p>Thank you for being here through 2026. More New York in 2027, filmed like I never got used to it.</p><p>Planning a New York visit? See what is on this week on the <a href=\"/nyc-events\">NYC events page</a>, and read next: <a href=\"/news/waterford-crystals-times-square-2027\">the Waterford crystals on the 2027 Ball</a> and the <a href=\"/new-year-in-new-york\">New Year in New York guide</a>.</p>"
+   }
+  ]
  }
 ]

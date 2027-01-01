@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://marinanewyorkcity.com/news-and-press</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -77,6 +77,12 @@
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://marinanewyorkcity.com/news/happy-new-year-2027-times-square</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://marinanewyorkcity.com/news/waterford-crystals-times-square-2027</loc>
