@@ -1231,11 +1231,11 @@ h1,h2,h3,h4{font-family:'Noto Serif Display XC','Noto Serif Display',Georgia,ser
             <div class="date-fields">
               <div class="field">
                 <label for="arrival">arrival</label>
-                <input id="arrival" name="arrival" type="date" min="2026-10-01" max="2026-12-31" required>
+                <input id="arrival" name="arrival" type="date" min="2026-10-01" max="2027-05-31" required>
               </div>
               <div class="field">
                 <label for="departure">departure</label>
-                <input id="departure" name="departure" type="date" min="2026-10-01" max="2026-12-31" required>
+                <input id="departure" name="departure" type="date" min="2026-10-01" max="2027-05-31" required>
               </div>
             </div>
             <button class="finder-action" type="submit">show events for my dates</button>
@@ -1803,8 +1803,14 @@ h1,h2,h3,h4{font-family:'Noto Serif Display XC','Noto Serif Display',Georgia,ser
       var arrival = document.getElementById('arrival');
       var departure = document.getElementById('departure');
       var results = document.getElementById('finder-results');
-      arrival.value = '2026-10-13';
-      departure.value = '2026-10-18';
+      var dayFromNow = function (days) {
+        var d = new Date();
+        d.setDate(d.getDate() + days);
+        var iso = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+        return iso > arrival.max ? arrival.max : iso;
+      };
+      arrival.value = dayFromNow(0);
+      departure.value = dayFromNow(5);
 
       arrival.addEventListener('change', function () {
         departure.min = arrival.value || '2026-10-01';
